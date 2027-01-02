@@ -1,0 +1,1755 @@
+{
+ "schema": 2,
+ "date": "2026-12-31",
+ "label": "31 Aralık Perşembe",
+ "createdAt": "2026-12-31T05:18:47+03:00",
+ "aiNotice": "Metinler yapay zekâ ile özetlendi, ses yapay zekâ ile üretildi.",
+ "voices": [
+  {
+   "id": "ses5",
+   "name": "İnce ses"
+  },
+  {
+   "id": "ses6",
+   "name": "Tok ses"
+  }
+ ],
+ "defaultVoice": "ses5",
+ "opening": {
+  "text": "Günaydın, BriefCast'e hoş geldin. 31 Aralık Perşembe yayınındayız.",
+  "ms": {
+   "ses5": 5808,
+   "ses6": 5991
+  },
+  "audio": {
+   "ses5": "2026-12-31/ses5-acilis.mp3",
+   "ses6": "2026-12-31/ses6-acilis.mp3"
+  }
+ },
+ "sections": [
+  {
+   "id": "turkey",
+   "title": "Türkiye Gündemi",
+   "items": [
+    {
+     "id": "af95e60f",
+     "title": "İLBANK ile 28 Milyar Liralık Yatırım",
+     "text": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, şehirlerin geleceğine yönelik projeler kapsamında İLBANK aracılığıyla 28 milyar 245 milyon lira yatırım gerçekleştirdiklerini bildirdi.",
+     "tone": "olumlu",
+     "source": "TRT Haber Ekonomi",
+     "url": "https://www.trthaber.com/haber/ekonomi/bakan-kurum-ilbank-ile-282-milyar-lira-yatirim-gerceklestirdik-968481.html",
+     "ms": {
+      "ses5": 20835,
+      "ses6": 21492
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-turkey-af95e60f.mp3",
+      "ses6": "2026-12-31/ses6-turkey-af95e60f.mp3"
+     }
+    },
+    {
+     "id": "20fe3d06",
+     "title": "Turizm İstihdamı Yüzde 51,5 Arttı",
+     "text": "Türkiye'de doğrudan turizm amaçlı istihdam 2021 ve 2025 yılları arasındaki dönemde yüzde 51,5 oranında artış gösterdi. Bu süreçte çalışan sayısı 782 binden 1 milyon 185 bine yükseldi.",
+     "tone": "olumlu",
+     "source": "TRT Haber Ekonomi",
+     "url": "https://www.trthaber.com/haber/ekonomi/turkiyede-dogrudan-turizm-amacli-istihdam-5-yilda-yuzde-515-artti-968431.html",
+     "ms": {
+      "ses5": 22803,
+      "ses6": 23532
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-turkey-20fe3d06.mp3",
+      "ses6": "2026-12-31/ses6-turkey-20fe3d06.mp3"
+     }
+    },
+    {
+     "id": "e8c92e74",
+     "title": "Yanıltıcı Reklamlara 309 Milyon Ceza",
+     "text": "Reklam Kurulu, 2026 yılı içerisinde karara bağladığı 1464 dosyada aldatıcı reklam ve haksız ticari uygulamalar tespit etti. Bu kapsamda ilgili işletmelere 309 milyon lirayı aşan idari para cezası kesildi.",
+     "tone": "notr",
+     "source": "TRT Haber Ekonomi",
+     "url": "https://www.trthaber.com/haber/ekonomi/yaniltici-reklam-ve-haksiz-ticari-uygulamalara-309-milyon-lira-ceza-968427.html",
+     "ms": {
+      "ses5": 23403,
+      "ses6": 24134
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-turkey-e8c92e74.mp3",
+      "ses6": "2026-12-31/ses6-turkey-e8c92e74.mp3"
+     }
+    },
+    {
+     "id": "11a0e63d",
+     "title": "Atık Yağları Döken İşletmeye Ceza",
+     "text": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerinin Adana'da yaptığı denetimlerde, tehlikeli atık motor yağlarını boş araziye döken işletmeye 10 milyon 490 bin lira idari para cezası verildi.",
+     "tone": "notr",
+     "source": "TRT Haber Ekonomi",
+     "url": "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html",
+     "ms": {
+      "ses5": 18353,
+      "ses6": 18938
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-turkey-11a0e63d.mp3",
+      "ses6": "2026-12-31/ses6-turkey-11a0e63d.mp3"
+     }
+    },
+    {
+     "id": "220e014a",
+     "title": "1000 Hakim ve Savcı Yardımcısı Alınacak",
+     "text": "Adalet Bakanı Akın Gürlek, 1000 hakim ve savcı yardımcısının alımına ilişkin sınav ilanının resmi olarak yayımlandığını duyurdu.",
+     "tone": "olumlu",
+     "source": "TRT Haber Gündem",
+     "url": "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html",
+     "ms": {
+      "ses5": 13415,
+      "ses6": 13837
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-turkey-220e014a.mp3",
+      "ses6": "2026-12-31/ses6-turkey-220e014a.mp3"
+     }
+    },
+    {
+     "id": "aa8ea072",
+     "title": "Deprem Bölgesine 190 Milyon Aktarıldı",
+     "text": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde yaşanan depremlerin ardından bölgeye 190 milyon lira kaynak aktarıldığını açıkladı. Bakan Çiftçi, vatandaşların her zaman yanında olacaklarını belirtti.",
+     "tone": "notr",
+     "source": "TRT Haber Gündem",
+     "url": "https://www.trthaber.com/haber/gundem/bakan-ciftci-deprem-bolgesine-190-milyon-lira-kaynak-aktarildi-968503.html",
+     "ms": {
+      "ses5": 20414,
+      "ses6": 21062
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-turkey-aa8ea072.mp3",
+      "ses6": "2026-12-31/ses6-turkey-aa8ea072.mp3"
+     }
+    },
+    {
+     "id": "1c4273bf",
+     "title": "Organize Suç Operasyonunda 81 Tutuklu",
+     "text": "İçişleri Bakanlığı, 7 ilde gerçekleştirilen organize suçlarla mücadele operasyonlarında hakkında işlem yapılan 153 şüpheliden 81'inin tutuklandığını açıkladı.",
+     "tone": "agir",
+     "source": "TRT Haber Gündem",
+     "url": "https://www.trthaber.com/haber/gundem/7-ilde-organize-suclarla-mucadele-operasyonu-81-tutuklama-968471.html",
+     "ms": {
+      "ses5": 17248,
+      "ses6": 17797
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-turkey-1c4273bf.mp3",
+      "ses6": "2026-12-31/ses6-turkey-1c4273bf.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Bakan Murat Kurum, İLBANK aracılığıyla şehirler için 28.245.000.000 lira yatırım yapıldığını açıkladı.",
+    "ms": {
+     "ses5": 10598,
+     "ses6": 10926
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-turkey-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-turkey-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2261,
+    "ses6": 2304
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-turkey.mp3",
+    "ses6": "2026-12-31/ses6-turkey.mp3"
+   }
+  },
+  {
+   "id": "world",
+   "title": "Dünya Gündemi",
+   "items": [
+    {
+     "id": "2119c701",
+     "title": "Rusya ve Ukrayna Arasında Esir Takası",
+     "text": "Rusya ve Ukrayna arasında karşılıklı 350'şer savaş esiri takas edildi. Taraflar arasında 48 saatlik ikinci geçici ateşkes başladı.",
+     "tone": "agir",
+     "source": "BBC Türkçe",
+     "url": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss",
+     "ms": {
+      "ses5": 15563,
+      "ses6": 16038
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-world-2119c701.mp3",
+      "ses6": "2026-12-31/ses6-world-2119c701.mp3"
+     }
+    },
+    {
+     "id": "9d211f97",
+     "title": "İran'daki Saldırı Bilançosu",
+     "text": "İsrail'in İran'da çoğunlukla evleri hedef alan saldırılarında en az 400 sivil hayatını kaybetti. New York Times'ın aktardığı bilgilere göre sivil kayıplar artmaya devam ediyor.",
+     "tone": "agir",
+     "source": "TRT Haber Dünya",
+     "url": "https://www.trthaber.com/haber/dunya/nyt-israilin-iranda-cogunlukla-evleri-hedef-alan-saldirilarinda-en-az-400-sivil-hayatini-kaybetti-968517.html",
+     "ms": {
+      "ses5": 16404,
+      "ses6": 16918
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-world-9d211f97.mp3",
+      "ses6": "2026-12-31/ses6-world-9d211f97.mp3"
+     }
+    },
+    {
+     "id": "29363cf2",
+     "title": "Trump'tan Küba Bildirimi",
+     "text": "ABD Başkanı Donald Trump, Küba'ya yönelik askeri saldırılar hakkında Kongreye resmi bildirimde bulundu. Bildirimin 1973 tarihli Savaş Yetkileri Yasası kapsamında yapıldığı bildirildi.",
+     "tone": "notr",
+     "source": "TRT Haber Dünya",
+     "url": "https://www.trthaber.com/haber/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongreye-resmi-bildirimde-bulundu-968515.html",
+     "ms": {
+      "ses5": 18217,
+      "ses6": 18780
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-world-29363cf2.mp3",
+      "ses6": "2026-12-31/ses6-world-29363cf2.mp3"
+     }
+    },
+    {
+     "id": "e68b2831",
+     "title": "Almanya'da 2027 Ücret Artışları",
+     "text": "Almanya'da 2027 yılında saatlik asgari ücret 14,60 euroya çıkacak. Emekli maaşlarına yüzde 4,1 oranında zam beklenirken aile yardımlarında da artış planlanıyor.",
+     "tone": "notr",
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/almanya-da-2027-de-maaş-ve-aile-yardımlarında-neler-değişiyor/a-80311744?maca=tur-rss-tur-all-1495-rdf",
+     "ms": {
+      "ses5": 18788,
+      "ses6": 19383
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-world-e68b2831.mp3",
+      "ses6": "2026-12-31/ses6-world-e68b2831.mp3"
+     }
+    },
+    {
+     "id": "bde705dc",
+     "title": "Dünya Nüfusu 8,34 Milyara Ulaştı",
+     "text": "Dünya nüfusu 2027 yılına girerken 8,34 milyara ulaştı. Avrupa'da doğal nüfus azalırken Afrika kıtasında artış sürüyor.",
+     "tone": "notr",
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/dünya-2027-ye-8-34-milyar-kişiyle-giriyor/a-80321762?maca=tur-rss-tur-all-1495-rdf",
+     "ms": {
+      "ses5": 16526,
+      "ses6": 17036
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-world-bde705dc.mp3",
+      "ses6": "2026-12-31/ses6-world-bde705dc.mp3"
+     }
+    },
+    {
+     "id": "a705ceb6",
+     "title": "Alman İş Dünyasından Hükümete Tepki",
+     "text": "Almanya'da iş dünyasının hükümete olan güveni sarsıldı. Yapılan anket sonuçlarına göre her 10 şirketten 9'u hükümet politikalarından memnun olmadığını belirtti.",
+     "tone": "notr",
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/almanya-da-iş-dünyasından-hükümete-sert-eleştiri/a-80321195?maca=tur-rss-tur-all-1495-rdf",
+     "ms": {
+      "ses5": 15605,
+      "ses6": 16109
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-world-a705ceb6.mp3",
+      "ses6": "2026-12-31/ses6-world-a705ceb6.mp3"
+     }
+    },
+    {
+     "id": "534cd736",
+     "title": "Almanya'da Cuma Namazı Yasağı",
+     "text": "Almanya'da aşırı sağcı AfD'nin girişimiyle Müslümanların belediyeye ait bir binada cuma namazı kılması yasaklandı. Karar kamuoyunda tepkilere yol açtı.",
+     "tone": "notr",
+     "source": "DW Türkçe",
+     "url": "https://www.dw.com/tr/almanya-da-afd-istedi-belediyeye-ait-binada-cuma-namazı-yasaklandı/a-80316024?maca=tur-rss-tur-all-1495-rdf",
+     "ms": {
+      "ses5": 14276,
+      "ses6": 14731
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-world-534cd736.mp3",
+      "ses6": "2026-12-31/ses6-world-534cd736.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "ABD Başkanı Donald Trump, Küba'ya yönelik askeri saldırılar hakkında Kongreye resmi bildirimde bulundu.",
+    "ms": {
+     "ses5": 8301,
+     "ses6": 8555
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-world-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-world-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2134,
+    "ses6": 2176
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-world.mp3",
+    "ses6": "2026-12-31/ses6-world.mp3"
+   }
+  },
+  {
+   "id": "stocks",
+   "title": "Ekonomi & Borsa",
+   "items": [
+    {
+     "id": "d8048ee6",
+     "title": "THY'den Airbus Siparişlerinde Değişiklik",
+     "text": "Türk Hava Yolları, Airbus'a verdiği 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürdü. Şirket ayrıca 10 adet A350F tipi kargo uçağı için kesin sipariş verme kararı aldı.",
+     "tone": "notr",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285",
+     "ticker": "THYAO",
+     "ms": {
+      "ses5": 22166,
+      "ses6": 22871
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-d8048ee6.mp3",
+      "ses6": "2026-12-31/ses6-stocks-d8048ee6.mp3"
+     }
+    },
+    {
+     "id": "e56b4931",
+     "title": "Fed Tutanaklarında Yeni Faiz Artışı Sinyali",
+     "text": "Fed’in aralık ayı toplantı tutanakları, yetkililerin neredeyse tamamının 2027’de yeni faiz artışlarını uygun gördüğünü ortaya koydu. Enflasyonda ilerlemenin durduğu değerlendirilirken, bazı üyeler daha büyük artışların da gündeme gelebileceğini belirtti.",
+     "tone": "notr",
+     "source": "CNBC-e",
+     "url": "https://www.cnbce.com/faiz/fed-tutanaklari-yetkililerin-neredeyse-tamami-2027de-yeni-faiz-artislari-bekliyor-h45193",
+     "ms": {
+      "ses5": 23915,
+      "ses6": 24668
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-e56b4931.mp3",
+      "ses6": "2026-12-31/ses6-stocks-e56b4931.mp3"
+     }
+    },
+    {
+     "id": "9cf27e79",
+     "title": "2027 Yılı Asgari Ücreti Belli Oldu",
+     "text": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan'ın duyurduğu karara göre net asgari ücret yüzde 30 artışla 36.521 TL olarak belirlendi.",
+     "tone": "notr",
+     "source": "CNN Türk Ekonomi",
+     "url": "https://www.cnnturk.com/ekonomi/zamli-maaslar-ne-zaman-yatacak-gunluk-ve-saatlik-asgari-ucret-hesaplama-zamli-asgari-ucret-ne-zaman-hesaplara-yatacak-2027-asgari-3517477",
+     "ms": {
+      "ses5": 16272,
+      "ses6": 16790
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-9cf27e79.mp3",
+      "ses6": "2026-12-31/ses6-stocks-9cf27e79.mp3"
+     }
+    },
+    {
+     "id": "64c842cd",
+     "title": "Doğan Holding'den Karel İçin Sermaye Hamlesi",
+     "text": "Doğan Holding'in bağlı ortaklığı Öncü GSYO, Karel Elektronik'in 4.200.000.000 TL'lik tahsisli sermaye artırımına 3.660.000.000 TL ile katılma kararı aldı.",
+     "tone": "notr",
+     "source": "Ekonomim",
+     "url": "https://www.ekonomim.com/sirketler/dogan-holdingden-3-milyar-660-milyon-tllik-karel-hamlesi-haberi-940805",
+     "ms": {
+      "ses5": 17300,
+      "ses6": 17853
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-64c842cd.mp3",
+      "ses6": "2026-12-31/ses6-stocks-64c842cd.mp3"
+     }
+    },
+    {
+     "id": "30855467",
+     "title": "Şirket Varlık Satışlarında Vergi Düzenlemesi",
+     "text": "Cumhurbaşkanı kararlarıyla şirketlerin belirli iştirak ve yatırım fonu paylarının satışından elde ettiği kazançlara uygulanan kurumlar vergisi istisnası yüzde 0’a indirildi. Devlet tahvili, Hazine bonosu ve belirli kira sertifikalarındaki stopaj düzenlemesi ise 2027 sonuna uzatıldı.",
+     "tone": "notr",
+     "source": "CNBC-e",
+     "url": "https://www.cnbce.com/haberler/sirketlerin-varlik-satisindaki-vergi-istisnasi-sifirlandi-tahvil-stopajinda-sure-uzatildi-h45197",
+     "ms": {
+      "ses5": 27227,
+      "ses6": 28092
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-30855467.mp3",
+      "ses6": "2026-12-31/ses6-stocks-30855467.mp3"
+     }
+    },
+    {
+     "id": "1974f2ea",
+     "title": "Benzin, Motorin ve Sigarada ÖTV Kararı",
+     "text": "Sigara ve bazı tütün ürünlerinde ÖTV oranı yüzde 40, maktu vergi tutarı 28,05 TL olarak belirlendi. Benzin, motorin ve LPG’de ise 2027’nin ilk 6 ayında otomatik ÖTV artışı uygulanmayacak.",
+     "tone": "notr",
+     "source": "CNBC-e",
+     "url": "https://www.cnbce.com/haberler/benzin-ve-motorinde-otomatik-otv-artisi-durduruldu-sigarada-yeni-oran-belli-oldu-h45196",
+     "ms": {
+      "ses5": 22227,
+      "ses6": 22923
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-1974f2ea.mp3",
+      "ses6": "2026-12-31/ses6-stocks-1974f2ea.mp3"
+     }
+    },
+    {
+     "id": "41bb2660",
+     "title": "Bankacılık İşlemlerinde Parasal Sınırlar Artırıldı",
+     "text": "BDDK, bankaların gayrimenkul değerleme hizmetleri ve kredi işlemlerinde uygulanan parasal sınırları 1 Ocak 2027'den itibaren artırdı. Gayrimenkuller için iki ayrı değerleme raporu zorunluluğu 10 milyon liradan 30 milyon liraya çıkarıldı.",
+     "tone": "notr",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3799273",
+     "ms": {
+      "ses5": 24175,
+      "ses6": 24945
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-41bb2660.mp3",
+      "ses6": "2026-12-31/ses6-stocks-41bb2660.mp3"
+     }
+    },
+    {
+     "id": "47ed82b8",
+     "title": "Tesla ile Anthropic Arasında Anlaşma",
+     "text": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını ve şirketle ilişkilerinin çok olumlu olduğunu açıkladı. Musk, SpaceX ve Tesla'da Anthropic kullanımına ilişkin anlaşmazlığın çözüldüğünü belirtti.",
+     "tone": "olumlu",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/tesla-anthropic-ile-uzun-vadeli-anlasma-imzaladi-3799284",
+     "ticker": "TSLA",
+     "ms": {
+      "ses5": 21102,
+      "ses6": 21765
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-47ed82b8.mp3",
+      "ses6": "2026-12-31/ses6-stocks-47ed82b8.mp3"
+     }
+    },
+    {
+     "id": "ef53e61a",
+     "title": "SpaceX Hakkında Gizli Kullanım İddiası",
+     "text": "The New York Times, SpaceX mühendislerinin yapay zeka sohbet robotu Grok'u eğitmek için Anthropic'in modellerini gizlice kullandığını iddia etti. Habere göre erişim kısıtlamaları çeşitli yöntemlerle aşıldı.",
+     "tone": "notr",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/spacex-in-anthropic-modellerini-gizlice-kullandigi-iddiasi-3799275",
+     "ms": {
+      "ses5": 19597,
+      "ses6": 20217
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-ef53e61a.mp3",
+      "ses6": "2026-12-31/ses6-stocks-ef53e61a.mp3"
+     }
+    },
+    {
+     "id": "550a7bfa",
+     "title": "Esnaf Kredilerinde Yeni Harcama Şartı",
+     "text": "Hazine destekli esnaf kredilerinde 2027 yılında kullandırılacak kredilerin en az yüzde 33’ü fatura ile belgelenen harcamalarda kullanılacak. Belirli kesinti, ücret ve komisyonlara ise yüzde 2 sınırı getirildi.",
+     "tone": "notr",
+     "source": "CNBC-e",
+     "url": "https://www.cnbce.com/haberler/esnaf-kredilerinde-yeni-donem-kredinin-en-az-yuzde-33u-harcamalarda-kullanilacak-h45199",
+     "ms": {
+      "ses5": 21145,
+      "ses6": 21819
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-550a7bfa.mp3",
+      "ses6": "2026-12-31/ses6-stocks-550a7bfa.mp3"
+     }
+    },
+    {
+     "id": "68e8303f",
+     "title": "Tarımsal Kredilerde Yeni Dönem Başlıyor",
+     "text": "Ziraat Bankası ve Tarım Kredi Kooperatifleri aracılığıyla kullandırılan Hazine faiz destekli tarımsal kredilerin şartları yeniden düzenlendi. Yeni karar kapsamında kredi limitleri ve faiz indirimleri üretim alanlarına göre belirlenirken uygulama 2029 sonuna kadar sürecek.",
+     "tone": "notr",
+     "source": "CNBC-e",
+     "url": "https://www.cnbce.com/haberler/tarimsal-kredilerde-yeni-donem-hazine-destekli-finansman-2029-sonuna-kadar-surecek-h45200",
+     "ms": {
+      "ses5": 25626,
+      "ses6": 26443
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-68e8303f.mp3",
+      "ses6": "2026-12-31/ses6-stocks-68e8303f.mp3"
+     }
+    },
+    {
+     "id": "7bae673e",
+     "title": "Akaryakıt ve Sigarada Yeni Vergi Kararları",
+     "text": "Cumhurbaşkanı kararlarıyla sigara ve tütün ürünlerinde ÖTV oranı yeniden belirlenirken, akaryakıt ürünlerini kapsayan otomatik ÖTV artışının 2027'nin ilk altı ayında uygulanmaması kararlaştırıldı.",
+     "tone": "notr",
+     "source": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/benzin-motorin-ve-sigarada-otv-duzenlemesi-4-ocakta-yururluge-girecek-haberi-940807",
+     "ms": {
+      "ses5": 20605,
+      "ses6": 21209
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-7bae673e.mp3",
+      "ses6": "2026-12-31/ses6-stocks-7bae673e.mp3"
+     }
+    },
+    {
+     "id": "f68d3de5",
+     "title": "ABD'den S-400 ve F-35 Açıklaması",
+     "text": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 hava savunma sistemlerini elden çıkarma kararını memnuniyetle karşıladıklarını bildirdi. Açıklamada bu adımın F-35 konusunda yeniden iş birliği yapılmasının önünü açacağı ifade edildi.",
+     "tone": "olumlu",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/abd-turkiye-nin-s-400-karari-f-35-isbirliginin-onunu-acacak-3799283",
+     "ms": {
+      "ses5": 22787,
+      "ses6": 23509
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-f68d3de5.mp3",
+      "ses6": "2026-12-31/ses6-stocks-f68d3de5.mp3"
+     }
+    },
+    {
+     "id": "7c263c29",
+     "title": "MarkAntalya AVM İhaleye Çıkarılıyor",
+     "text": "Antalya'nın en büyük alışveriş merkezlerinden MarkAntalya AVM, 8 milyar lira muhammen bedelle satışa çıkarıldı.",
+     "tone": "notr",
+     "source": "Ekonomim",
+     "url": "https://www.ekonomim.com/ekonomi/dev-alisveris-merkezi-icin-satis-karari-8-milyar-liradan-ihaleye-cikiyor-haberi-940803",
+     "ms": {
+      "ses5": 12221,
+      "ses6": 12606
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-stocks-7c263c29.mp3",
+      "ses6": "2026-12-31/ses6-stocks-7c263c29.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Türk Hava Yolları, 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürdü ve 10 adet kargo uçağı sipariş etti.",
+    "ms": {
+     "ses5": 12630,
+     "ses6": 13023
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-stocks-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-stocks-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2306,
+    "ses6": 2340
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-stocks.mp3",
+    "ses6": "2026-12-31/ses6-stocks.mp3"
+   }
+  },
+  {
+   "id": "business",
+   "title": "İş Dünyası & Girişim",
+   "items": [
+    {
+     "id": "c5b9243e",
+     "title": "Robbyant 840 Milyon Dolar Yatırım Aldı",
+     "text": "Ant Group bünyesindeki yapay zeka şirketi Robbyant, A serisi yatırım turunda 20'den fazla yatırımcının katılımıyla 840 milyon dolar tutarında kaynak sağladı. Şirket, bu finansmanı robotlara yönelik temel yapay zeka modellerini geliştirmek ve ticari kullanımı hızlandırmak için değerlendirecek.",
+     "tone": "olumlu",
+     "source": "Webrazzi",
+     "url": "https://webrazzi.com/2026/12/29/yapay-zeka-sirketi-robbyant-840-milyon-dolar-yatirim-aldi/",
+     "ms": {
+      "ses5": 26851,
+      "ses6": 27705
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-business-c5b9243e.mp3",
+      "ses6": "2026-12-31/ses6-business-c5b9243e.mp3"
+     }
+    },
+    {
+     "id": "6bf0cc7f",
+     "title": "Wand, Quantillium Şirketini Bünyesine Kattı",
+     "text": "Otonom yapay zeka ajanları geliştiren Wand, finansal teknoloji şirketi Quantillium'u satın aldı. Bu hamleyle Wand, Quantillium'un küresel finansal veri altyapısını kendi platformuna entegre ederek yapay zeka tabanlı finansal araştırma ve analiz araçları geliştirmeyi hedefliyor.",
+     "tone": "olumlu",
+     "source": "Webrazzi",
+     "url": "https://webrazzi.com/2026/12/30/wand-ai-finansal-veri-sirketi-quantillium-u-satin-aldi/",
+     "ms": {
+      "ses5": 25126,
+      "ses6": 25926
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-business-6bf0cc7f.mp3",
+      "ses6": "2026-12-31/ses6-business-6bf0cc7f.mp3"
+     }
+    },
+    {
+     "id": "c89865d0",
+     "title": "Turkcell Trabzonspor'un Sponsoru Oldu",
+     "text": "Turkcell, yıllık bedeli 5 milyon euro olan anlaşmayla Trabzonspor'un stadyum ve forma sponsoru oldu. İmza ile birlikte stadyumun yeni adı Turkcell Stadyumu olarak belirlendi.",
+     "tone": "olumlu",
+     "source": "Log.com.tr",
+     "url": "https://www.log.com.tr/turkcell-trabzonsporun-stadyum-ve-forma-sponsoru-oldu/",
+     "ms": {
+      "ses5": 17021,
+      "ses6": 17557
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-business-c89865d0.mp3",
+      "ses6": "2026-12-31/ses6-business-c89865d0.mp3"
+     }
+    },
+    {
+     "id": "2f4091c9",
+     "title": "Türkiye'nin OSB Sayısı 376 Oldu",
+     "text": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Ankara ve Çorum'da kurulan iki yeni organize sanayi bölgesi ile ülkedeki toplam OSB sayısının 376'ya ulaştığını açıkladı.",
+     "tone": "notr",
+     "source": "Ekonomi Gazetesi",
+     "url": "https://www.ekonomigazetesi.com/ekonomi/osb-sayisi-376ya-ulasti-95675",
+     "ms": {
+      "ses5": 17970,
+      "ses6": 18545
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-business-2f4091c9.mp3",
+      "ses6": "2026-12-31/ses6-business-2f4091c9.mp3"
+     }
+    },
+    {
+     "id": "317c822b",
+     "title": "OMSAN Lojistik TURQUALITY Programına Girdi",
+     "text": "OMSAN Lojistik, TURQUALITY programına kabul edildi. Şirket yönetimi bu gelişmeyi yarım asırlık deneyim ve operasyonel yetkinliklerin bir sonucu olarak değerlendirdi.",
+     "tone": "olumlu",
+     "source": "Ekonomi Gazetesi",
+     "url": "https://www.ekonomigazetesi.com/sirket-haberleri/omsan-lojistik-turquality-programina-dahil-edildi-95673",
+     "ms": {
+      "ses5": 18693,
+      "ses6": 19289
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-business-317c822b.mp3",
+      "ses6": "2026-12-31/ses6-business-317c822b.mp3"
+     }
+    },
+    {
+     "id": "e44fb56c",
+     "title": "Türk Telekom Toptan Tarifelerinde Artış Öngörüsü",
+     "text": "TELKODER Başkanı Halil Nadir Teberci, Türk Telekom'un 1 Ocak itibarıyla toptan tarifelerinde yaklaşık yüzde 13 oranında artış öngördüğünü belirtti. Bu maliyet artışının internet hizmet fiyatlarına zam baskısı yapması bekleniyor.",
+     "tone": "agir",
+     "source": "Log.com.tr",
+     "url": "https://www.log.com.tr/telkoder-baskani-teberci-turk-telekomun-1-ocak-itibariyla-toptan-tarifelerinde-yaklasik-yuzde-13-oraninda-artis-ongordugunu-belirtti/",
+     "ms": {
+      "ses5": 23176,
+      "ses6": 23904
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-business-e44fb56c.mp3",
+      "ses6": "2026-12-31/ses6-business-e44fb56c.mp3"
+     }
+    },
+    {
+     "id": "00d24860",
+     "title": "Kasım Ayı İşsizlik Oranı Yüzde 9,3 Oldu",
+     "text": "TÜİK verilerine göre kasım ayında işsizlik oranı aylık bazda 0,9 puan artışla yüzde 9,3 seviyesine yükseldi. Aynı dönemde genç işsizlik oranı da yüzde 18,1 olarak gerçekleşti.",
+     "tone": "agir",
+     "source": "Ekonomi Gazetesi",
+     "url": "https://www.ekonomigazetesi.com/ekonomi/issizlik-kasimda-yuzde-93e-yukseldi-95672",
+     "ms": {
+      "ses5": 22341,
+      "ses6": 23051
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-business-00d24860.mp3",
+      "ses6": "2026-12-31/ses6-business-00d24860.mp3"
+     }
+    },
+    {
+     "id": "b2f0a72a",
+     "title": "Hizmet Üretici Fiyatları Yıllık Yüzde 35,11 Arttı",
+     "text": "TÜİK verilerine göre Hizmet Üretici Fiyat Endeksi kasım ayında aylık bazda yüzde 0,18 azalırken, yıllık bazda yüzde 35,11 oranında artış gösterdi.",
+     "tone": "agir",
+     "source": "Ekonomi Gazetesi",
+     "url": "https://www.ekonomigazetesi.com/ekonomi/hizmet-uretici-fiyatlari-yillik-yuzde-3511-artti-95670",
+     "ms": {
+      "ses5": 19897,
+      "ses6": 20522
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-business-b2f0a72a.mp3",
+      "ses6": "2026-12-31/ses6-business-b2f0a72a.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Yapay zeka şirketi Robbyant, 20'den fazla yatırımcının katılımıyla 840 milyon dolar yatırım aldı.",
+    "ms": {
+     "ses5": 8428,
+     "ses6": 8685
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-business-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-business-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2674,
+    "ses6": 2752
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-business.mp3",
+    "ses6": "2026-12-31/ses6-business.mp3"
+   }
+  },
+  {
+   "id": "technology",
+   "title": "Teknoloji & Yapay Zekâ",
+   "items": [
+    {
+     "id": "22635b9b",
+     "title": "Oracle, OpenAI Çipleri İçin Borçlanıyor",
+     "text": "Oracle, OpenAI'ın özel tasarım yapay zekâ çiplerini almak için 15,7 milyar dolara kadar kredi kullanmaya hazırlanıyor. Şirketin bu çiplerleri OpenAI'a kiralaması bekleniyor.",
+     "tone": "notr",
+     "source": "Donanım Haber",
+     "url": "https://www.donanimhaber.com/oracle-openai-in-yapay-zeka-ciplerini-satin-alacak--214858",
+     "ms": {
+      "ses5": 18425,
+      "ses6": 19018
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-technology-22635b9b.mp3",
+      "ses6": "2026-12-31/ses6-technology-22635b9b.mp3"
+     }
+    },
+    {
+     "id": "776acfae",
+     "title": "TSMC Pazar Payını Artırıyor",
+     "text": "Counterpoint verilerine göre TSMC'nin çip üretim pazarındaki payı yüzde 75'e ulaştı. Şirketin 2026 gelirinin yaklaşık 176 milyar dolara çıkması öngörülüyor.",
+     "tone": "notr",
+     "source": "ShiftDelete.Net",
+     "url": "https://shiftdelete.net/tsmc-pazar-payi-dorduncu-ceyrek-counterpoint",
+     "ms": {
+      "ses5": 17535,
+      "ses6": 18093
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-technology-776acfae.mp3",
+      "ses6": "2026-12-31/ses6-technology-776acfae.mp3"
+     }
+    },
+    {
+     "id": "1ac1bda5",
+     "title": "Google TPU Üretimini Artırıyor",
+     "text": "Google, TSMC gibi üreticilerde yaptırdığı TPU miktarını Nvidia seviyesine getirmeyi hedefliyor. Meta da Crux AI'ın 2027 TPU kapasitesinin büyük kısmını kiraladı.",
+     "tone": "notr",
+     "source": "ShiftDelete.Net",
+     "url": "https://shiftdelete.net/google-tpu-uretimi-2027-nvidia-reuters",
+     "ticker": "GOOGL",
+     "ms": {
+      "ses5": 18373,
+      "ses6": 18955
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-technology-1ac1bda5.mp3",
+      "ses6": "2026-12-31/ses6-technology-1ac1bda5.mp3"
+     }
+    },
+    {
+     "id": "3bffd5f8",
+     "title": "World Labs'tan 3D Harita Aracı",
+     "text": "World Labs'ın geliştirdiği Martel isimli yapay zekâ sistemi, harita düzenlerini üç boyutlu sanal ortamlara dönüştürebiliyor.",
+     "tone": "notr",
+     "source": "Donanım Haber",
+     "url": "https://www.donanimhaber.com/world-labs-in-yapay-zek-si-haritalari-3d-dunyalara-donusturuyor--214860",
+     "ms": {
+      "ses5": 12846,
+      "ses6": 13251
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-technology-3bffd5f8.mp3",
+      "ses6": "2026-12-31/ses6-technology-3bffd5f8.mp3"
+     }
+    },
+    {
+     "id": "cbb9f8e2",
+     "title": "Google Gemini Kodları Sızdırıldı",
+     "text": "FBI, Google'ın Gemini 4 Hydrogen ve Carbon modellerine ait kodların çalındığı siber saldırıyı soruşturuyor. Olayın boyutu henüz netleşmedi.",
+     "tone": "agir",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "ticker": "GOOGL",
+     "ms": {
+      "ses5": 14339,
+      "ses6": 14795
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-technology-cbb9f8e2.mp3",
+      "ses6": "2026-12-31/ses6-technology-cbb9f8e2.mp3"
+     }
+    },
+    {
+     "id": "24816a37",
+     "title": "Meta'nın Yapay Zekâ Şefinden Açıklama",
+     "text": "Meta'nın yapay zekâ şefi Alexandr Wang, yapay zekânın şirket kurma ve para kazanma konularında insanları geride bırakacağını savundu.",
+     "tone": "notr",
+     "source": "Donanım Haber",
+     "url": "https://www.donanimhaber.com/meta-nin-yapay-zeka-sefinden-olay-sozler-insanlar-cok-aptal--214849",
+     "ms": {
+      "ses5": 13636,
+      "ses6": 14068
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-technology-24816a37.mp3",
+      "ses6": "2026-12-31/ses6-technology-24816a37.mp3"
+     }
+    },
+    {
+     "id": "b0383381",
+     "title": "Google'dan Pixel AI Hamlesi",
+     "text": "Google, Pixel 10 ve Pixel 11 cihazlarındaki Camera Coach özelliğini kaldıracağını duyurdu. Özellik önümüzdeki günlerde otomatik olarak silinecek.",
+     "tone": "notr",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "ticker": "GOOGL",
+     "ms": {
+      "ses5": 14952,
+      "ses6": 15415
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-technology-b0383381.mp3",
+      "ses6": "2026-12-31/ses6-technology-b0383381.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Oracle, OpenAI'ın yapay zeka çipleri için 15,7 milyar dolara kadar kredi kullanmaya hazırlanıyor.",
+    "ms": {
+     "ses5": 8703,
+     "ses6": 8970
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-technology-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-technology-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2641,
+    "ses6": 2706
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-technology.mp3",
+    "ses6": "2026-12-31/ses6-technology.mp3"
+   }
+  },
+  {
+   "id": "robotics",
+   "title": "Robotik",
+   "items": [
+    {
+     "id": "ab189566",
+     "title": "Badminton Şampiyonu Çinli Robota Karşı",
+     "text": "Badminton dünya şampiyonu Shi Yuqi, Çin'de geliştirilen yapay zekâ kontrollü bir robota karşı ilk seti 21-4 kaybetti. Karşılaşmanın devamında sporcu robotun bazı sınırlamalarını keşfetti.",
+     "tone": "notr",
+     "source": "Donanım Haber",
+     "url": "https://www.donanimhaber.com/badminton-dunya-sampiyonu-cinli-robota-maglup-oldu--214848",
+     "ms": {
+      "ses5": 18599,
+      "ses6": 19192
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-robotics-ab189566.mp3",
+      "ses6": "2026-12-31/ses6-robotics-ab189566.mp3"
+     }
+    },
+    {
+     "id": "0de7db16",
+     "title": "Agibot NORA İnsansı Robotunu Tanıttı",
+     "text": "Şanghay'da 29 Aralık'ta tanıtılan insan boyutundaki NORA, eğlence sektöründe kullanılmak üzere tasarlandı. Agibot, robotların fiziksel veya tekrarlayan işler dışındaki potansiyelini bu modelle araştırıyor.",
+     "tone": "notr",
+     "source": "Robotics & Automation News",
+     "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+     "ms": {
+      "ses5": 20272,
+      "ses6": 20917
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-robotics-0de7db16.mp3",
+      "ses6": "2026-12-31/ses6-robotics-0de7db16.mp3"
+     }
+    },
+    {
+     "id": "81ec6ef1",
+     "title": "Xiaomi Robetik Vakfı Yeni Modeliyle Sahada",
+     "text": "Xiaomi, yeni genel amaçlı robot vakıf modeli Xiaomi-Robotics-2'yi tanıttı. Model, robotların yabancı ortamlara uyum sağlamasını ve daha geniş görevleri yerine getirmesini hedefliyor.",
+     "tone": "notr",
+     "source": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
+     "ms": {
+      "ses5": 19022,
+      "ses6": 19625
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-robotics-81ec6ef1.mp3",
+      "ses6": "2026-12-31/ses6-robotics-81ec6ef1.mp3"
+     }
+    },
+    {
+     "id": "0b0a94b6",
+     "title": "Açık Deniz Platformunda Denetim Robotu",
+     "text": "Denetim robotu, 2024 yılında kıyıdan 175 km açıkta bulunan Shell platformunda görev yaptı. Altı ay boyunca robot, 1.997 denetim noktası kaydederek 9,33 km yol kat etti.",
+     "tone": "notr",
+     "source": "Robotics & Automation News",
+     "url": "https://roboticsandautomationnews.com/2026/12/30/what-a-mobile-robot-platform-has-to-survive-before-it-reaches-an-inspection-site/109572/",
+     "ms": {
+      "ses5": 21433,
+      "ses6": 22113
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-robotics-0b0a94b6.mp3",
+      "ses6": "2026-12-31/ses6-robotics-0b0a94b6.mp3"
+     }
+    },
+    {
+     "id": "3b2de6d5",
+     "title": "Doosan Robotics Yapay Zekâlı Zımparalama Sistemi",
+     "text": "Doosan Robotics, iş parçalarını tanıyıp bitiş parametrelerini hesaplayabilen yapay zekâ destekli robotik zımparalama sistemi geliştirdi. Şirket sistemi CES 2027'de sergileyecek.",
+     "tone": "notr",
+     "source": "Robotics & Automation News",
+     "url": "https://roboticsandautomationnews.com/2026/12/29/doosan-robotics-develops-ai-powered-autonomous-sanding-system/109491/",
+     "ms": {
+      "ses5": 19675,
+      "ses6": 20296
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-robotics-3b2de6d5.mp3",
+      "ses6": "2026-12-31/ses6-robotics-3b2de6d5.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Dünya şampiyonu Shi Yuqi, yapay zeka kontrollü robota karşı ilk seti 21-4 kaybetti.",
+    "ms": {
+     "ses5": 7452,
+     "ses6": 7678
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-robotics-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-robotics-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 1841,
+    "ses6": 1885
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-robotics.mp3",
+    "ses6": "2026-12-31/ses6-robotics.mp3"
+   }
+  },
+  {
+   "id": "sports",
+   "title": "Spor",
+   "items": [
+    {
+     "id": "764726e6",
+     "title": "Ediz Gürel'den dünya ikinciliği",
+     "text": "Milli satranççı Ediz Gürel, İstanbul'daki Dünya Yıldırım Satranç Şampiyonası'nda finalde Magnus Carlsen'e kaybederek gümüş madalya kazandı. Genç sporcu bu sonuçla organizasyonu ikinci sırada tamamladı.",
+     "tone": "olumlu",
+     "source": "Hürriyet Spor",
+     "url": "https://www.hurriyet.com.tr/sporarena/satrancta-tarihi-basari-ediz-gurel-dunya-ikincisi-43432407",
+     "ms": {
+      "ses5": 18195,
+      "ses6": 18770
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-sports-764726e6.mp3",
+      "ses6": "2026-12-31/ses6-sports-764726e6.mp3"
+     }
+    },
+    {
+     "id": "c0602d77",
+     "title": "Beşiktaş Fuzul'den Münih'te galibiyet",
+     "text": "EuroLeague'in 20. haftasında Beşiktaş Fuzul, deplasmanda Bayern Münih'i son saniyede bulduğu üç sayılık basketle 74-72 mağlup etti. Siyah-beyazlılar bu sonuçla mağlubiyet serisine son verdi.",
+     "tone": "olumlu",
+     "source": "Sabah Spor",
+     "url": "https://www.sabah.com.tr/spor/basketbol/2026/12/30/besiktas-fuzulden-munihte-muthis-galibiyet",
+     "ms": {
+      "ses5": 18622,
+      "ses6": 19213
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-sports-c0602d77.mp3",
+      "ses6": "2026-12-31/ses6-sports-c0602d77.mp3"
+     }
+    },
+    {
+     "id": "0d6316b3",
+     "title": "Alperen Şengün'den 28 sayı",
+     "text": "NBA'de Los Angeles Lakers, konuk ettiği Houston Rockets'ı 131-113 yendi. Houston forması giyen milli basketbolcu Alperen Şengün karşılaşmayı 28 sayı, 8 ribaund, 6 asist ve 1 top çalmayla tamamladı.",
+     "tone": "notr",
+     "source": "Hürriyet Spor",
+     "url": "https://www.hurriyet.com.tr/sporarena/alperen-sengunden-lakers-potasina-28-sayi-43431881",
+     "ms": {
+      "ses5": 20555,
+      "ses6": 21207
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-sports-0d6316b3.mp3",
+      "ses6": "2026-12-31/ses6-sports-0d6316b3.mp3"
+     }
+    },
+    {
+     "id": "7ed06e0b",
+     "title": "Anadolu Efes'ten farklı galibiyet",
+     "text": "Basketbol Avrupa Ligi'nin 20. haftasında Anadolu Efes, sahasında Barcelona'yı 101-75 mağlup etti. Başantrenör Pablo Laso, karşılaşmanın ardından çok hak edilmiş bir galibiyet elde ettiklerini söyledi.",
+     "tone": "olumlu",
+     "source": "Sabah Spor",
+     "url": "https://www.sabah.com.tr/spor/basketbol/2026/12/30/pablo-laso-cok-hak-edilmis-bir-galibiyet",
+     "ms": {
+      "ses5": 18932,
+      "ses6": 19528
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-sports-7ed06e0b.mp3",
+      "ses6": "2026-12-31/ses6-sports-7ed06e0b.mp3"
+     }
+    },
+    {
+     "id": "8dc4e07a",
+     "title": "Liverpool'dan Aston Villa'ya 5 gol",
+     "text": "Liverpool, Premier Lig'in 18. haftasında deplasmanda Aston Villa'yı 2-0 geriye düştüğü maçta 5-2 mağlup etti. Kırmızı-beyazlılar sahadan farklı galibiyetle ayrıldı.",
+     "tone": "olumlu",
+     "source": "Sabah Spor",
+     "url": "https://www.sabah.com.tr/spor/futbol/2026/12/30/liverpool-2-0dan-dondu-farka-kostu",
+     "ms": {
+      "ses5": 17041,
+      "ses6": 17581
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-sports-8dc4e07a.mp3",
+      "ses6": "2026-12-31/ses6-sports-8dc4e07a.mp3"
+     }
+    },
+    {
+     "id": "6b01b451",
+     "title": "Chelsea'den Ipswich Town'a 4 gol",
+     "text": "İngiltere Premier Lig'in 18. haftasında Chelsea, deplasmanda Ipswich Town'ı 4-0 yenerek puanını 29'a çıkardı. Londra ekibi müsabakayı dört golle kazandı.",
+     "tone": "olumlu",
+     "source": "Sabah Spor",
+     "url": "https://www.sabah.com.tr/spor/futbol/2026/12/30/chelsea-ipswichi-4-golle-gecti",
+     "ms": {
+      "ses5": 16290,
+      "ses6": 16800
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-sports-6b01b451.mp3",
+      "ses6": "2026-12-31/ses6-sports-6b01b451.mp3"
+     }
+    },
+    {
+     "id": "da91fada",
+     "title": "Arsenal Fulham deplasmanında kazandı",
+     "text": "Arsenal, Premier Lig'in 18. haftasında deplasmanda Fulham'ı 2-1 mağlup etti. Lider unvanıyla sahaya çıkan ekip hata yapmadı.",
+     "tone": "olumlu",
+     "source": "Sabah Spor",
+     "url": "https://www.sabah.com.tr/spor/futbol/2026/12/30/lider-arsenal-hata-yapmadi",
+     "ms": {
+      "ses5": 14052,
+      "ses6": 14497
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-sports-da91fada.mp3",
+      "ses6": "2026-12-31/ses6-sports-da91fada.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Milli satranççı Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda gümüş madalya kazandı.",
+    "ms": {
+     "ses5": 7112,
+     "ses6": 7327
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-sports-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-sports-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 1813,
+    "ses6": 1857
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-sports.mp3",
+    "ses6": "2026-12-31/ses6-sports.mp3"
+   }
+  },
+  {
+   "id": "science",
+   "title": "Bilim & Uzay",
+   "items": [
+    {
+     "id": "434efb25",
+     "title": "Geminid Meteor Yağmuru Çin Semalarında",
+     "text": "Dünya, asteroit 3200 Phaethon'un bıraktığı kalıntılardan geçerken Çin semalarında Geminid Meteor Yağmuru görüntülendi. NASA'nın Günün Astronomi Fotoğrafı'nda paylaşılan kompozit kare, 15 Aralık 2026 tarihinde 40 dakikalık sürede kaydedildi.",
+     "tone": "notr",
+     "source": "NASA",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+     "ms": {
+      "ses5": 23227,
+      "ses6": 23966
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-science-434efb25.mp3",
+      "ses6": "2026-12-31/ses6-science-434efb25.mp3"
+     }
+    },
+    {
+     "id": "6ab041ae",
+     "title": "Dev Radyo Kabarcıkları ve Halkalar",
+     "text": "Astronomlar, LEDA 217397 adlı eliptik galaksinin etrafında her birinin yarıçapı yaklaşık 372.000 ışık yılı olan iki büyük radyo kabarcığı keşfetti. The Astrophysical Journal Letters dergisinde 25 Kasım'da yayımlanan bulgu, gizemli soluk radyo halkalarının kökenine ışık tutuyor.",
+     "tone": "notr",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+     "ms": {
+      "ses5": 27415,
+      "ses6": 28287
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-science-6ab041ae.mp3",
+      "ses6": "2026-12-31/ses6-science-6ab041ae.mp3"
+     }
+    },
+    {
+     "id": "3aca5420",
+     "title": "Charm Kuarklardan Oluşan Yeni Parçacık Ailesi",
+     "text": "CMS İşbirliği, iki charm kuark ve iki charm antikuark içeren egzotik parçacıklardan oluşan yeni bir aile buldu. Phys.org sitesinde yer alan sonuçlar, güçlü etkileşimin kuarkları nasıl bağladığına dair net veriler sunuyor.",
+     "tone": "notr",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+     "ms": {
+      "ses5": 21509,
+      "ses6": 22190
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-science-3aca5420.mp3",
+      "ses6": "2026-12-31/ses6-science-3aca5420.mp3"
+     }
+    },
+    {
+     "id": "8b187759",
+     "title": "Yüksek Oksijenli Ortamlar İçin Dokuma Kumaş",
+     "text": "İspanya merkezli Techs Santanderina firması, gelecekteki ay ve Mars görevleri için yüksek oksijenli ortamlara uygun dokuma kumaş geliştirdi. NASA'nın Langely Araştırma Merkezi'nden Kamili J. Shaw'un paylaştığına göre kumaş, NASA standartlarındaki alev testlerini başarıyla geçti.",
+     "tone": "notr",
+     "source": "NASA",
+     "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+     "ms": {
+      "ses5": 26341,
+      "ses6": 27187
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-science-8b187759.mp3",
+      "ses6": "2026-12-31/ses6-science-8b187759.mp3"
+     }
+    },
+    {
+     "id": "ca3ad27f",
+     "title": "Mars'ta Yaşam Yüzeyin Hemen Altında Olabilir",
+     "text": "Bilim insanları, Mars'taki yaşamın yüzeyin sadece milimetrelerce altında havadan su çekerek saklanabileceğini belirtti. ScienceDaily'de yayımlanan çalışmada, yaşayan Mars mikroplarını aramaya rehberlik edecek beş hayatta kalma stratejisi açıklandı.",
+     "tone": "notr",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+     "ms": {
+      "ses5": 21889,
+      "ses6": 22580
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-science-ca3ad27f.mp3",
+      "ses6": "2026-12-31/ses6-science-ca3ad27f.mp3"
+     }
+    },
+    {
+     "id": "5a6d9ee0",
+     "title": "Siirt'te Öğrencilerin Geliştirdiği Roket Uçtu",
+     "text": "Siirt Üniversitesinde yüksek lisans öğrencisi Şahin Bayram'ın öncülüğünde geliştirilen roket, ilk kapsamlı denemesinde 300 metre irtifaya ulaştı. TRT Haber'in aktardığına göre deneme başarıyla tamamlandı.",
+     "tone": "notr",
+     "source": "TRT Bilim Teknoloji",
+     "url": "https://www.trthaber.com/haber/bilim-teknoloji/ogrencilerinin-gelistirdigi-roket-ilk-denemede-300-metreye-ulasti-968438.html",
+     "ms": {
+      "ses5": 19754,
+      "ses6": 20395
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-science-5a6d9ee0.mp3",
+      "ses6": "2026-12-31/ses6-science-5a6d9ee0.mp3"
+     }
+    },
+    {
+     "id": "c4bed470",
+     "title": "Velociraptor Türlerinde Yeni Keşif",
+     "text": "Fosif türlerini belirlemeye yönelik yeni bir yöntem, tek bir tür olarak sınıflandırılan Velociraptor kalıntılarının aslında 4 farklı türü temsil ettiğini gösterdi. ScienceDaily'de yer alan araştırma, dinozor çeşitliliğinin şimdiye kadar az tahmin edilmiş olabileceğini ortaya koydu.",
+     "tone": "notr",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+     "ms": {
+      "ses5": 24461,
+      "ses6": 25239
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-science-c4bed470.mp3",
+      "ses6": "2026-12-31/ses6-science-c4bed470.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Çin semalarında görüntülenen Geminid Meteor Yağmuru NASA'nın sayfasında paylaşıldı.",
+    "ms": {
+     "ses5": 6655,
+     "ses6": 6863
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-science-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-science-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2101,
+    "ses6": 2134
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-science.mp3",
+    "ses6": "2026-12-31/ses6-science.mp3"
+   }
+  },
+  {
+   "id": "health",
+   "title": "Sağlık & Yaşam",
+   "items": [
+    {
+     "id": "19a45715",
+     "title": "Yerli CAR-T Tedavisiyle Sağlığına Kavuştu",
+     "text": "Akdeniz Üniversitesi CAR-T ve Hücresel Tedaviler Üretim Merkezi'nde yerli CAR-T hücre tedavisinin uygulandığı 78 yaşındaki kanser hastası Meryem Öztoprak, yeni nesil tedaviyle sağlığına kavuştu.",
+     "tone": "olumlu",
+     "source": "TRT Haber Sağlık",
+     "url": "https://www.trthaber.com/haber/saglik/78-yasindaki-kanser-hastasi-yerli-car-t-ile-sagligina-kavustu-968477.html",
+     "ms": {
+      "ses5": 20090,
+      "ses6": 20716
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-health-19a45715.mp3",
+      "ses6": "2026-12-31/ses6-health-19a45715.mp3"
+     }
+    },
+    {
+     "id": "a306caaa",
+     "title": "Amerika'da Kızamık Vakaları Artıyor",
+     "text": "Amerika Birleşik Devletleri'nde kızamık vakaları artmaya devam ederken, yıl içindeki toplam vakalar 10.000 sınırına yaklaşıyor.",
+     "tone": "agir",
+     "source": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-measles-surges-cases.html",
+     "ms": {
+      "ses5": 12904,
+      "ses6": 13313
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-health-a306caaa.mp3",
+      "ses6": "2026-12-31/ses6-health-a306caaa.mp3"
+     }
+    },
+    {
+     "id": "0b89a85f",
+     "title": "Birinci Basamakta 460 Milyonu Aşkın Başvuru",
+     "text": "Sağlık Bakanlığı, yıl boyunca 8.413 Aile Sağlığı Merkezi ve 366 Sağlıklı Hayat Merkezi başta olmak üzere tüm birinci basamak sağlık tesislerinde 460 milyonu aşkın başvurunun karşılandığını açıkladı.",
+     "tone": "notr",
+     "source": "Sabah Sağlık",
+     "url": "https://www.sabah.com.tr/saglik/2026/12/30/saglik-bakanligi-2026da-460-milyonu-askin-basvuru-karsilandi",
+     "ms": {
+      "ses5": 22413,
+      "ses6": 23040
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-health-0b89a85f.mp3",
+      "ses6": "2026-12-31/ses6-health-0b89a85f.mp3"
+     }
+    },
+    {
+     "id": "a2246845",
+     "title": "Sarımsaktaki Bileşik Kas Kaybına Karşı",
+     "text": "Japon bilim insanları, sarımsakta bulunan özel bir bileşiğin yaşlanmayla ortaya çıkan kas kaybı ve güçsüzlük üzerinde etkili olabileceğini keşfetti. Cell Metabolism dergisinde yayımlanan araştırma, bu bileşiğin kasları genç tutabileceğini gösteriyor.",
+     "tone": "olumlu",
+     "source": "Sabah Sağlık",
+     "url": "https://www.sabah.com.tr/saglik/2026/12/30/sarimsak-kaslari-genc-tutabilir-mi",
+     "ms": {
+      "ses5": 22873,
+      "ses6": 23592
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-health-a2246845.mp3",
+      "ses6": "2026-12-31/ses6-health-a2246845.mp3"
+     }
+    },
+    {
+     "id": "fdc7896a",
+     "title": "Şeker Alternatifleri ve İnme Riski",
+     "text": "Laboratuvar araştırmaları, yaygın olarak kullanılan bir şeker ikamesi olan eritritolün kan damarı fonksiyonunu bozarakeğ inme riskini artırabileceğini öne sürüyor. Bilim insanları bu zararlı değişimlerin, tek bir şekersiz içecekteki miktara eş değer düzeyde bile ortaya çıkabildiğini gözlemledi.",
+     "tone": "agir",
+     "source": "ScienceDaily Sağlık",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+     "ms": {
+      "ses5": 25817,
+      "ses6": 26639
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-health-fdc7896a.mp3",
+      "ses6": "2026-12-31/ses6-health-fdc7896a.mp3"
+     }
+    },
+    {
+     "id": "21d20f83",
+     "title": "Basit Kan Testi Alzheimer Teşhis Hatalarını Yakalıyor",
+     "text": "Gıda ve İlaç Dairesi tarafından onaylanan basit bir kan testi, doktorların ilk başta yanlış teşhis koyduğu vakaların yaklaşık üçte ikisinde doğru tanıyı işaret etti. Bu test, hastaların en etkili olabilecek dönemde tedaviye ulaşmasını sağlayabilir.",
+     "tone": "olumlu",
+     "source": "ScienceDaily Sağlık",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+     "ms": {
+      "ses5": 23625,
+      "ses6": 24372
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-health-21d20f83.mp3",
+      "ses6": "2026-12-31/ses6-health-21d20f83.mp3"
+     }
+    },
+    {
+     "id": "9e62306b",
+     "title": "RSV Aşısı İki Sezon Boyunca Koruma Sağlıyor",
+     "text": "Annals of Internal Medicine dergisinde yayımlanan bir çalışmaya göre, solunum sinsityal virüsü aşısının etkililiği zamanla azalsa da, virüse bağlı acil servis başvuruları, hastaneler ve kritik hastalıklara karşı iki RSV sezonu boyunca koruma sağlamaya devam ediyor.",
+     "tone": "olumlu",
+     "source": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
+     "ms": {
+      "ses5": 24545,
+      "ses6": 25178
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-health-9e62306b.mp3",
+      "ses6": "2026-12-31/ses6-health-9e62306b.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Akdeniz Üniversitesi'nde yerli CAR-T hücre tedavisi uygulanan 78 yaşındaki Meryem Öztoprak sağlığına kavuştu.",
+    "ms": {
+     "ses5": 9983,
+     "ses6": 10291
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-health-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-health-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2212,
+    "ses6": 2251
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-health.mp3",
+    "ses6": "2026-12-31/ses6-health.mp3"
+   }
+  },
+  {
+   "id": "culture",
+   "title": "Kültür & Sanat",
+   "items": [
+    {
+     "id": "3e034c98",
+     "title": "Sinemalarda Yılın En Çok İzlenen Filmi Açıkladı",
+     "text": "Türkiye sinemalarında bu yıl toplam izleyici sayısı 33 milyonu aştı. En çok izlenen yapım, 3 milyon 62 bin 73 seyirciye ulaşan \"2 Aile Arasında\" filmi oldu.",
+     "tone": "olumlu",
+     "source": "TRT Kültür Sanat",
+     "url": "https://www.trthaber.com/haber/kultur-sanat/sinemalarda-2026nin-en-cok-izlenen-filmi-belli-oldu-968450.html",
+     "ms": {
+      "ses5": 18351,
+      "ses6": 18932
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-culture-3e034c98.mp3",
+      "ses6": "2026-12-31/ses6-culture-3e034c98.mp3"
+     }
+    },
+    {
+     "id": "f1817e6a",
+     "title": "2026 Yılının Kelimesi Gerçeklik Seçildi",
+     "text": "Türk Dil Kurumu'nun 317 bini aşkın kişinin katılımıyla gerçekleştirdiği halk oylaması sonuçlandı. Oylama sonucunda 2026 yılının kelimesi \"gerçeklik\" olarak belirlendi.",
+     "tone": "notr",
+     "source": "TRT Kültür Sanat",
+     "url": "https://www.trthaber.com/haber/kultur-sanat/2026-yilinin-kelimesi-gerceklik-oldu-968454.html",
+     "ms": {
+      "ses5": 19106,
+      "ses6": 19714
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-culture-f1817e6a.mp3",
+      "ses6": "2026-12-31/ses6-culture-f1817e6a.mp3"
+     }
+    },
+    {
+     "id": "967b6fba",
+     "title": "Wallace & Gromit'in Yaratıcısı Nick Park'a Şövalyelik Unvanı",
+     "text": "Oscar ödüllü animatör Nick Park, İngiltere Kralı Charles'ın 2027 yeni yıl onur listesinde yer aldı. Wallace & Gromit'in yaratıcısı olan ünlü isim şövalyelik unvanına layık görüldü.",
+     "tone": "olumlu",
+     "source": "Variety",
+     "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/",
+     "ms": {
+      "ses5": 19683,
+      "ses6": 20306
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-culture-967b6fba.mp3",
+      "ses6": "2026-12-31/ses6-culture-967b6fba.mp3"
+     }
+    },
+    {
+     "id": "f68a3926",
+     "title": "Patti Smith Konser Belgeseli Sinemalarla Buluşuyor",
+     "text": "Magnolia Pictures, sanatçının 1975 tarihli albüm turnesini konu alan \"Patti Smith: Year Of Horses\" konser belgeselinin ABD haklarını aldı. Film, 12 Şubat'ta sinemaseverlerle buluşacak.",
+     "tone": "notr",
+     "source": "Variety",
+     "url": "https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/",
+     "ms": {
+      "ses5": 21321,
+      "ses6": 22002
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-culture-f68a3926.mp3",
+      "ses6": "2026-12-31/ses6-culture-f68a3926.mp3"
+     }
+    },
+    {
+     "id": "d9a30168",
+     "title": "Kültür ve Sanat Dünyasında Kayıplar Yılı",
+     "text": "Türkiye'de ve dünyada kültür, sanat ve edebiyat alanında önemli eserler bırakan çok sayıda isim 2026 yılında hayata veda etti. Kültür dünyası bu yıl değerli ustalarını kaybetti.",
+     "tone": "agir",
+     "source": "TRT Kültür Sanat",
+     "url": "https://www.trthaber.com/haber/kultur-sanat/kultur-ve-sanat-dunyasi-2026da-yildiz-isimlerini-kaybetti-968430.html",
+     "ms": {
+      "ses5": 18201,
+      "ses6": 18784
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-culture-d9a30168.mp3",
+      "ses6": "2026-12-31/ses6-culture-d9a30168.mp3"
+     }
+    },
+    {
+     "id": "2b70f0d9",
+     "title": "Oyuncu Peter Walker 99 Yaşında Hayatını Kaybetti",
+     "text": "Sinema, televizyon ve Broadway sahnelerinin tanınan isimlerinden Peter Walker 99 yaşında yaşamını yitirdi. Sanatçı kariyeri boyunca pek çok yapımda rol almıştı.",
+     "tone": "agir",
+     "source": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/",
+     "ms": {
+      "ses5": 18415,
+      "ses6": 18996
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-culture-2b70f0d9.mp3",
+      "ses6": "2026-12-31/ses6-culture-2b70f0d9.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Türkiye sinemalarında yılın en çok izlenen filmi 3.062.073 seyirciye ulaşan \"2 Aile Arasında\" oldu.",
+    "ms": {
+     "ses5": 9675,
+     "ses6": 9973
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-culture-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-culture-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2333,
+    "ses6": 2362
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-culture.mp3",
+    "ses6": "2026-12-31/ses6-culture.mp3"
+   }
+  },
+  {
+   "id": "auto",
+   "title": "Otomobil & Ulaşım",
+   "items": [
+    {
+     "id": "2a05cf99",
+     "title": "BMW i1 Ailesi 2027 Yılında Tanıtılabilir",
+     "text": "Alman otomobil üreticisinin yeni elektrikli kompakt üyesi Neue Klasse ailesinin en küçük üyesi olarak yola çıkmaya hazırlanıyor. Modelin örtüsünün 2027 yılındaki Münih Otomobil Fuarı'nda kalkması ve 2028'de yollara çıkması bekleniyor.",
+     "tone": "notr",
+     "source": "Motor1 Türkiye",
+     "url": "https://tr.motor1.com/news/820527/bmw-elektrik-i1-zaman-cizelgesi/",
+     "ms": {
+      "ses5": 24553,
+      "ses6": 25333
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-auto-2a05cf99.mp3",
+      "ses6": "2026-12-31/ses6-auto-2a05cf99.mp3"
+     }
+    },
+    {
+     "id": "86a6edb9",
+     "title": "BYD İspanya'da Hızlı Şarj İstasyonları Kuracak",
+     "text": "BYD, 2028 yılına kadar İspanya genelinde 300 adet ultra hızlı Flash Charging istasyonu kurmayı planlıyor. Bu istasyonlar, markanın elektrikli araçlarını sadece 5 dakikada şarj edebilme kapasitesine sahip olacak.",
+     "tone": "notr",
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/",
+     "ms": {
+      "ses5": 22218,
+      "ses6": 22921
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-auto-86a6edb9.mp3",
+      "ses6": "2026-12-31/ses6-auto-86a6edb9.mp3"
+     }
+    },
+    {
+     "id": "598805fb",
+     "title": "Genesis GV90 Kısa Sürede Bin Beş Yüz Sipariş Aldı",
+     "text": "Genesis markasının tam boy elektrikli amiral gemisi GV90, tanıtılmasının ardından yirmi günde 1.500 sipariş almayı başardı. Sipariş verenlerin yarısı ise aracı 140.000 dolarlık koç kapılı versiyonuyla tercih etti.",
+     "tone": "olumlu",
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/30/genesis-gv90-draws-1500-orders-20-days-half-140k-coach-door-version/",
+     "ms": {
+      "ses5": 23308,
+      "ses6": 24045
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-auto-598805fb.mp3",
+      "ses6": "2026-12-31/ses6-auto-598805fb.mp3"
+     }
+    },
+    {
+     "id": "68bb3d54",
+     "title": "Volkswagen ID. Up Modeliyle Yollara Dönüyor",
+     "text": "Volkswagen, en küçük elektrikli şehir otomobili sınıfında Up ismini yeniden hayata geçiriyor. ID. Every1 modelinden ilham alan ID. Up, Avrupalı sürücüler için uygun fiyatlı ve neşeli bir tasarım sunacak.",
+     "tone": "notr",
+     "source": "Car and Driver",
+     "url": "https://www.caranddriver.com/news/a74805924/volkswagen-id-up-name-announced/",
+     "ms": {
+      "ses5": 22410,
+      "ses6": 23098
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-auto-68bb3d54.mp3",
+      "ses6": "2026-12-31/ses6-auto-68bb3d54.mp3"
+     }
+    },
+    {
+     "id": "12846e54",
+     "title": "Çin Elektrikli Araç Sübvansiyonlarını Yeniden Başlatıyor",
+     "text": "Çin, 2027 yılı itibarıyla benzinli araçları kapsam dışı bırakarak elektrikli araç alımlarına yaklaşık 2.000 dolara varan teşvikler sunmaya hazırlanıyor. Yeni program fiyatın %6'sını kapsayacak şekilde 13.000 yuana kadar destek sağlayacak.",
+     "tone": "notr",
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
+     "ms": {
+      "ses5": 24371,
+      "ses6": 25152
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-auto-12846e54.mp3",
+      "ses6": "2026-12-31/ses6-auto-12846e54.mp3"
+     }
+    },
+    {
+     "id": "048a4206",
+     "title": "Toyota GR Celica Ralli Ruhuyla Geri Dönüyor",
+     "text": "Toyota, Celica ismini 300 beygir gücündeki yeni GR Celica Ralli aracıyla yeniden pistlere taşıyor. Araç Tokyo Otomobil Fuarı'nda sergilenecek ve 2027 WRC sezonunda mücadele edecek.",
+     "tone": "olumlu",
+     "source": "Car and Driver",
+     "url": "https://www.caranddriver.com/news/a74813152/toyota-gr-celica-rally1-debut/",
+     "ms": {
+      "ses5": 20450,
+      "ses6": 21107
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-auto-048a4206.mp3",
+      "ses6": "2026-12-31/ses6-auto-048a4206.mp3"
+     }
+    },
+    {
+     "id": "36da9c53",
+     "title": "Türkiye Üretimi Cappadocia 4x4 Almanya Yolunda",
+     "text": "Türkiye'de üretimi gerçekleştirilen Cappadocia 4x4 modeli Almanya pazarına doğru yola çıktı. Söz konusu araç, Volkswagen Transporter PanAmericana temeli üzerine geliştirildi.",
+     "tone": "olumlu",
+     "source": "Motor1 Türkiye",
+     "url": "https://tr.motor1.com/news/820267/demonte-karavan-cappadocia-4x4/",
+     "ms": {
+      "ses5": 19756,
+      "ses6": 20371
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-auto-36da9c53.mp3",
+      "ses6": "2026-12-31/ses6-auto-36da9c53.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "BMW'nin yeni kompakt elektrikli modelinin 2027 yılında tanıtılması planlanıyor.",
+    "ms": {
+     "ses5": 7304,
+     "ses6": 7527
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-auto-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-auto-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2420,
+    "ses6": 2465
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-auto.mp3",
+    "ses6": "2026-12-31/ses6-auto.mp3"
+   }
+  },
+  {
+   "id": "gaming",
+   "title": "Oyun",
+   "items": [
+    {
+     "id": "0d005d4a",
+     "title": "Warhammer 40,000: Dark Heresy Ertelendi",
+     "text": "Owlcat Games, Warhammer 40,000: Dark Heresy oyununu cila aşaması için 4 hafta erteleme kararı aldı. Stüdyo, çıkış tarihini bu süre kadar ileriye taşıdı.",
+     "tone": "notr",
+     "source": "Eurogamer",
+     "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+     "ms": {
+      "ses5": 16009,
+      "ses6": 16528
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-gaming-0d005d4a.mp3",
+      "ses6": "2026-12-31/ses6-gaming-0d005d4a.mp3"
+     }
+    },
+    {
+     "id": "7c9eaa94",
+     "title": "PlayStation Plus Ocak 2027 Oyunları",
+     "text": "PlayStation Plus Ocak 2027 oyunları Ghost of Yōtei Legends, Kena, Party Animals ve Tails of Iron 2 olarak açıklandı. Bu 4 oyun 5 Ocak ile 1 Şubat tarihleri arasında üyelerle buluşacak.",
+     "tone": "olumlu",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/playstation-plus-ocak-2027-oyunlari-duyuruldu-haber-265516",
+     "ms": {
+      "ses5": 20425,
+      "ses6": 21067
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-gaming-7c9eaa94.mp3",
+      "ses6": "2026-12-31/ses6-gaming-7c9eaa94.mp3"
+     }
+    },
+    {
+     "id": "cc64681e",
+     "title": "Konami'den Yeni Silent Hill Dalgaları",
+     "text": "Konami, Silent Hill serisini ikinci ve üçüncü dalga oyunlarla genişletmek istediklerini ve ilk oyunun yeniden yapımı hakkında yeni haberler geleceğini onayladı.",
+     "tone": "olumlu",
+     "source": "Eurogamer",
+     "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+     "ms": {
+      "ses5": 15135,
+      "ses6": 15614
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-gaming-cc64681e.mp3",
+      "ses6": "2026-12-31/ses6-gaming-cc64681e.mp3"
+     }
+    },
+    {
+     "id": "6e3257d3",
+     "title": "Moore Threads'ten DLSS Rakibi Teknoloji",
+     "text": "Çinli Moore Threads, yeni ekran kartının ardından NVIDIA DLSS teknolojisine alternatif görüntü yükseltme sistemini gösterdi ve ilk test sonuçlarını paylaştı.",
+     "tone": "notr",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/cinli-moore-threads-nvidia-dlss-ye-rakip-teknolojisini-gosterdi-teknoloji-265513",
+     "ms": {
+      "ses5": 16054,
+      "ses6": 16568
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-gaming-6e3257d3.mp3",
+      "ses6": "2026-12-31/ses6-gaming-6e3257d3.mp3"
+     }
+    },
+    {
+     "id": "f20ba0df",
+     "title": "Super Mario Odyssey PS4 Pro'da Çalıştırıldı",
+     "text": "Super Mario Odyssey, bir hayran projesi sayesinde Switch konsolu dışında, herhangi bir emülatör kullanılmadan PlayStation 4 Pro üzerinde çalıştırıldı.",
+     "tone": "olumlu",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/super-mario-odyssey-playstation-4-pro-da-calistirildi-haber-265514",
+     "ms": {
+      "ses5": 15733,
+      "ses6": 16240
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-gaming-f20ba0df.mp3",
+      "ses6": "2026-12-31/ses6-gaming-f20ba0df.mp3"
+     }
+    },
+    {
+     "id": "3d82b0b2",
+     "title": "Sony'nin Gizlilik Politikasında AI Değişikliği",
+     "text": "Sony, PlayStation gizlilik politikasını güncelleyerek kullanıcı verilerinin yapay zeka geliştirmek ve eğitmek amacıyla kullanılmasına izin veren bir düzenleme yaptı ve bu durum için kapatma seçeneği sunmuyor.",
+     "tone": "agir",
+     "source": "PC Gamer",
+     "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+     "ms": {
+      "ses5": 19376,
+      "ses6": 19995
+     },
+     "audio": {
+      "ses5": "2026-12-31/ses5-gaming-3d82b0b2.mp3",
+      "ses6": "2026-12-31/ses6-gaming-3d82b0b2.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Owlcat Games, Warhammer 40,000: Dark Heresy oyununu 4 hafta erteleme kararı aldı.",
+    "ms": {
+     "ses5": 7082,
+     "ses6": 7296
+    },
+    "audio": {
+     "ses5": "2026-12-31/ses5-gaming-tanitim.mp3",
+     "ses6": "2026-12-31/ses6-gaming-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 1815,
+    "ses6": 1859
+   },
+   "audio": {
+    "ses5": "2026-12-31/ses5-gaming.mp3",
+    "ses6": "2026-12-31/ses6-gaming.mp3"
+   }
+  }
+ ],
+ "closing": {
+  "text": "Bugünlük bu kadar. Bu yayın yapay zekâ ile hazırlanıp seslendirildi ve yatırım tavsiyesi içermez. İyi günler.",
+  "ms": {
+   "ses5": 10163,
+   "ses6": 10443
+  },
+  "audio": {
+   "ses5": "2026-12-31/ses5-kapanis.mp3",
+   "ses6": "2026-12-31/ses6-kapanis.mp3"
+  }
+ }
+}

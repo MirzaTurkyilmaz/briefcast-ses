@@ -1,0 +1,80 @@
+{
+ "date": "2027-01-02",
+ "kaynaklar": {
+  "turkey": {
+   "TRT Haber Gündem": 40,
+   "TRT Haber Ekonomi": 37,
+   "BBC Türkçe": 9
+  },
+  "world": {
+   "TRT Haber Dünya": 40,
+   "BBC Türkçe": 9,
+   "DW Türkçe": 13
+  },
+  "stocks": {
+   "Bloomberg HT": 38,
+   "CNBC-e": 40,
+   "Ekonomim": 40,
+   "CNN Türk Ekonomi": 35,
+   "CNBC Technology": 4
+  },
+  "business": {
+   "Webrazzi": 11,
+   "TechCrunch Startups": 2,
+   "Ekonomi Gazetesi": 25,
+   "Log.com.tr": 10
+  },
+  "technology": {
+   "ShiftDelete.Net": 40,
+   "Donanım Haber": 39,
+   "Webtekno": 5,
+   "TechCrunch": 8,
+   "The Verge": 7,
+   "TRT Bilim Teknoloji": 0
+  },
+  "robotics": {
+   "IEEE Spectrum Robotics": 0,
+   "Robotics & Automation News": 15,
+   "Tech Xplore Robotics": 0,
+   "Robohub": 2,
+   "New Atlas Robotics": 2,
+   "Interesting Engineering": 10
+  },
+  "sports": {
+   "Hürriyet Spor": 33,
+   "CNN Türk Spor": 28,
+   "Sabah Spor": 10
+  },
+  "science": {
+   "ScienceDaily": 7,
+   "Phys.org": 30,
+   "Space.com": 16,
+   "NASA": 10,
+   "TRT Bilim Teknoloji": 4
+  },
+  "health": {
+   "ScienceDaily Sağlık": 4,
+   "Medical Xpress": 7,
+   "Sabah Sağlık": 1,
+   "TRT Haber Sağlık": 0
+  },
+  "culture": {
+   "TRT Kültür Sanat": 1,
+   "Sabah Kültür Sanat": 0,
+   "Variety": 10,
+   "The Hollywood Reporter": 10
+  },
+  "auto": {
+   "Motor1 Türkiye": 6,
+   "Electrek": 20,
+   "Motor1": 20,
+   "Car and Driver": 15
+  },
+  "gaming": {
+   "Merlin'in Kazanı": 27,
+   "Polygon": 10,
+   "PC Gamer": 10,
+   "Eurogamer": 5
+  }
+ }
+}

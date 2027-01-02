@@ -1,0 +1,223 @@
+{
+ "schema": 1,
+ "days": [
+  {
+   "date": "2027-01-02",
+   "label": "2 Ocak Cumartesi",
+   "summary": "Ticaret Bakanlığı, alıcı ve satıcıları dolandırıcılıktan koruyan güvenli ödeme sistemini bugün itibarıyla zorunlu kıldı. Türk askerlerinin de yer aldığı BM Barış Gücü, Lübnan'daki görev bölgesinden ayrılma sürecini başlattı. Merkez Bankası, ticari geç ödemeler için temerrüt faizini %41 yaparken asgari giderim tutarını 2.190,00 Türk lirası belirledi.",
+   "counts": {
+    "turkey": 7,
+    "world": 8,
+    "stocks": 13,
+    "business": 8,
+    "technology": 7,
+    "robotics": 4,
+    "sports": 7,
+    "science": 7,
+    "health": 7,
+    "culture": 7,
+    "auto": 7,
+    "gaming": 7
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "label": "1 Ocak Cuma",
+   "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye Sanayi Karbonsuzlaştırma Yatırım Platformu ile 2030 yılına kadar 5 milyar avro kaynak sağlanacağını duyurdu. Milli Savunma Bakanlığı, Rus yapımı S-400 hava savunma sistemlerinin 30 Aralık itibarıyla ülkeden ayrıldığını açıkladı. Borsa İstanbul'da BIST 100 endeksi haftalık bazda yüzde 6,22 değer kazanarak 11.762,39 puana yükseldi.",
+   "counts": {
+    "turkey": 8,
+    "world": 8,
+    "stocks": 14,
+    "business": 7,
+    "technology": 7,
+    "robotics": 3,
+    "sports": 7,
+    "science": 6,
+    "health": 7,
+    "culture": 6,
+    "auto": 7,
+    "gaming": 7
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "label": "31 Aralık Perşembe",
+   "summary": "Bakan Murat Kurum, İLBANK aracılığıyla şehirler için 28.245.000.000 lira yatırım yapıldığını açıkladı. ABD Başkanı Donald Trump, Küba'ya yönelik askeri saldırılar hakkında Kongreye resmi bildirimde bulundu. Türk Hava Yolları, 25 adet A350-900 tipi uçak siparişini A350-1000 modeline dönüştürdü ve 10 adet kargo uçağı sipariş etti.",
+   "counts": {
+    "turkey": 7,
+    "world": 7,
+    "stocks": 14,
+    "business": 8,
+    "technology": 7,
+    "robotics": 5,
+    "sports": 7,
+    "science": 7,
+    "health": 7,
+    "culture": 6,
+    "auto": 7,
+    "gaming": 6
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "label": "30 Aralık Çarşamba",
+   "summary": "Sağlık Bakanlığı, merkez ve taşra teşkilatları için 29.061 sözleşmeli personel alım ilanını Resmi Gazete'de yayımladı. ABD Başkanı Donald Trump, Rusya ve Ukrayna arasında toplam 1.400 kişinin yer alacağı bir esir takası yapılacağını duyurdu. Nvidia, yapay zeka girişimlerine yaptığı büyük yatırımlarla sektördeki büyüme ivmesini artırdı.",
+   "counts": {
+    "turkey": 8,
+    "world": 9,
+    "stocks": 13,
+    "business": 8,
+    "technology": 4,
+    "robotics": 9,
+    "sports": 7,
+    "science": 7,
+    "health": 7,
+    "culture": 6,
+    "auto": 7,
+    "gaming": 7
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "label": "29 Aralık Salı",
+   "summary": "Çevre Bakanı Murat Kurum, deprem bölgesindeki projelerle bağımsız bölüm sayısının 670 bine ulaştığını açıkladı. Sırbistan'daki cumhurbaşkanlığı seçimini Öğrenci Listesi adayı Radomir Saicic açık farkla kazandı. Tüpraş, İzmit Rafinerisi'ndeki dönüşüm tesisi bakımının yaklaşık 45 gün süreceğini bildirdi.",
+   "counts": {
+    "turkey": 9,
+    "world": 7,
+    "stocks": 13,
+    "business": 9,
+    "technology": 7,
+    "robotics": 4,
+    "sports": 7,
+    "science": 7,
+    "health": 7,
+    "culture": 7,
+    "auto": 7,
+    "gaming": 7
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "label": "28 Aralık Pazartesi",
+   "summary": "Tarım ve Orman Bakanlığı, yılbaşı öncesinde güvenilir gıda için 81 ilde denetimlerini sürdürüyor. Brent petrolün şubat vadeli varil fiyatı international piyasalarda 90,88 dolar seviyesinde bulunuyor. Aselsan ile Tusaş arasında toplam 549.294.621 dolar tutarında yeni sözleşmeler imzalandı.",
+   "counts": {
+    "turkey": 8,
+    "world": 6,
+    "stocks": 12,
+    "business": 5,
+    "technology": 7,
+    "robotics": 6,
+    "sports": 7,
+    "science": 5,
+    "health": 7,
+    "culture": 7,
+    "auto": 7,
+    "gaming": 7
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "label": "27 Aralık Pazar",
+   "summary": "Sağlık Bakanlığı envanterine katılan 600 yeni kara ambulansı ve aracı yarın Ankara'da törenle hizmete alınıyor. Kuzey Kıbrıs'ta CTP ve TDP koalisyon hükümeti kurma konusunda anlaşmaya vardı. Borsa İstanbul'da BIST 100 endeksi yüzde 0,58 değer kazanırken onay bekleyen şirket sayısı 24 oldu.",
+   "counts": {
+    "turkey": 5,
+    "world": 9,
+    "stocks": 14,
+    "business": 7,
+    "technology": 3,
+    "robotics": 5,
+    "sports": 7,
+    "science": 7,
+    "health": 5,
+    "culture": 7,
+    "auto": 7
+   }
+  }
+ ],
+ "categories": [
+  {
+   "id": "turkey",
+   "title": "Türkiye Gündemi",
+   "short": "Türkiye",
+   "color": "#D8434B",
+   "defaultLevel": 3
+  },
+  {
+   "id": "world",
+   "title": "Dünya Gündemi",
+   "short": "Dünya",
+   "color": "#3B78D8",
+   "defaultLevel": 3
+  },
+  {
+   "id": "stocks",
+   "title": "Ekonomi & Borsa",
+   "short": "Ekonomi",
+   "color": "#2E9B6A",
+   "defaultLevel": 3
+  },
+  {
+   "id": "business",
+   "title": "İş Dünyası & Girişim",
+   "short": "İş dünyası",
+   "color": "#9A62D9",
+   "defaultLevel": 3
+  },
+  {
+   "id": "technology",
+   "title": "Teknoloji & Yapay Zekâ",
+   "short": "Teknoloji",
+   "color": "#0E9FA8",
+   "defaultLevel": 3
+  },
+  {
+   "id": "robotics",
+   "title": "Robotik",
+   "short": "Robotik",
+   "color": "#FF6B4A",
+   "defaultLevel": 3
+  },
+  {
+   "id": "sports",
+   "title": "Spor",
+   "short": "Spor",
+   "color": "#E08A2E",
+   "defaultLevel": 3
+  },
+  {
+   "id": "science",
+   "title": "Bilim & Uzay",
+   "short": "Bilim",
+   "color": "#5D5FEF",
+   "defaultLevel": 3
+  },
+  {
+   "id": "health",
+   "title": "Sağlık & Yaşam",
+   "short": "Sağlık",
+   "color": "#D95B8F",
+   "defaultLevel": 3
+  },
+  {
+   "id": "culture",
+   "title": "Kültür & Sanat",
+   "short": "Kültür",
+   "color": "#C9A227",
+   "defaultLevel": 3
+  },
+  {
+   "id": "auto",
+   "title": "Otomobil & Ulaşım",
+   "short": "Otomobil",
+   "color": "#7D6B5D",
+   "defaultLevel": 3
+  },
+  {
+   "id": "gaming",
+   "title": "Oyun",
+   "short": "Oyun",
+   "color": "#7BBF3F",
+   "defaultLevel": 3
+  }
+ ]
+}

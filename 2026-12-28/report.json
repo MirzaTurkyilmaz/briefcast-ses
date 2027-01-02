@@ -1,0 +1,1688 @@
+{
+ "schema": 2,
+ "date": "2026-12-28",
+ "label": "28 Aralık Pazartesi",
+ "createdAt": "2026-12-28T10:58:06+03:00",
+ "aiNotice": "Metinler yapay zekâ ile özetlendi, ses yapay zekâ ile üretildi.",
+ "voices": [
+  {
+   "id": "ses5",
+   "name": "İnce ses"
+  },
+  {
+   "id": "ses6",
+   "name": "Tok ses"
+  }
+ ],
+ "defaultVoice": "ses5",
+ "opening": {
+  "text": "Günaydın, BriefCast'e hoş geldin. 28 Aralık Pazartesi yayınındayız.",
+  "ms": {
+   "ses5": 6184,
+   "ses6": 6375
+  },
+  "audio": {
+   "ses5": "2026-12-28/ses5-acilis.mp3",
+   "ses6": "2026-12-28/ses6-acilis.mp3"
+  }
+ },
+ "sections": [
+  {
+   "id": "turkey",
+   "title": "Türkiye Gündemi",
+   "items": [
+    {
+     "id": "3be7dc76",
+     "title": "81 İlde Gıda Denetimi",
+     "text": "Tarım ve Orman Bakanlığı, yılbaşı öncesinde vatandaşların güvenilir gıdaya ulaşması için 81 ilde eş zamanlı denetimlerini sürdürüyor. Bakan İbrahim Yumaklı, sağlığı tehdit eden olumsuzluklara karşı sıfır tolerans anlayışıyla sahada olduklarını belirtti.",
+     "tone": "notr",
+     "source": "TRT Haber Gündem",
+     "url": "https://www.trthaber.com/haber/gundem/yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi-968093.html",
+     "ms": {
+      "ses5": 23124,
+      "ses6": 23857
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-turkey-3be7dc76.mp3",
+      "ses6": "2026-12-28/ses6-turkey-3be7dc76.mp3"
+     }
+    },
+    {
+     "id": "f6cc955e",
+     "title": "AVM'lerde İbadet Genelgesi",
+     "text": "Ticaret Bakanlığı, bazı AVM'lerin cuma namazı vaktinde iş yerini kapatmak isteyen işletmelere engel olduğu yönündeki şikayetler üzerine yeni bir genelge yayımladı. Bakanlık, çalışanların ibadet etmesine imkan sağlanmasını istedi.",
+     "tone": "notr",
+     "source": "TRT Haber Ekonomi",
+     "url": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
+     "ms": {
+      "ses5": 20295,
+      "ses6": 20934
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-turkey-f6cc955e.mp3",
+      "ses6": "2026-12-28/ses6-turkey-f6cc955e.mp3"
+     }
+    },
+    {
+     "id": "778737a9",
+     "title": "Türkşeker Personel Alımı",
+     "text": "Türkiye Şeker Fabrikaları AŞ, bünyesindeki şeker ve makine fabrikalarında istihdam edilmek üzere 259 sürekli işçi alımı gerçekleştirecek. Başvurular ilgili kurumun şartları doğrultusunda alınacak.",
+     "tone": "notr",
+     "source": "TRT Haber Ekonomi",
+     "url": "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html",
+     "ms": {
+      "ses5": 19219,
+      "ses6": 19822
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-turkey-778737a9.mp3",
+      "ses6": "2026-12-28/ses6-turkey-778737a9.mp3"
+     }
+    },
+    {
+     "id": "3fcca76a",
+     "title": "Uzman Yardımcısı Alımı",
+     "text": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, uzman yardımcısı pozisyonunda görevlendirmek üzere 38 personel alımı yapacağını duyurdu. İlgili kadrolar için hazırlıklar başladı.",
+     "tone": "notr",
+     "source": "TRT Haber Gündem",
+     "url": "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak-968081.html",
+     "ms": {
+      "ses5": 17249,
+      "ses6": 17797
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-turkey-3fcca76a.mp3",
+      "ses6": "2026-12-28/ses6-turkey-3fcca76a.mp3"
+     }
+    },
+    {
+     "id": "bcbfc591",
+     "title": "Altın Üretimi Hedefi",
+     "text": "Türkiye'nin yıllık 100 tonluk altın üretimi hedefi doğrultusunda mevcut projelerin devreye girmesi bekleniyor. Üretimin 2027 yılında 35 tona, uygun şartlarda ise 40 tona yaklaşabileceği öngörülüyor.",
+     "tone": "olumlu",
+     "source": "TRT Haber Ekonomi",
+     "url": "https://www.trthaber.com/haber/ekonomi/turkiye-altin-uretiminde-yeni-yilda-40-tona-yaklasabilir-968028.html",
+     "ms": {
+      "ses5": 18617,
+      "ses6": 19184
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-turkey-bcbfc591.mp3",
+      "ses6": "2026-12-28/ses6-turkey-bcbfc591.mp3"
+     }
+    },
+    {
+     "id": "a1224cf8",
+     "title": "Fazla Aidat Önerisi",
+     "text": "Tesis Yöneticileri Konfederasyonu Genel Başkanı Yahya Sağır, apartman ve sitelerde 2026 hesaplarının denetlenmesini istedi. Sağır, fazla tahsil edilen tutarların 2027 aidatlarından düşülmesini veya iade edilmesini önerdi.",
+     "tone": "notr",
+     "source": "TRT Haber Ekonomi",
+     "url": "https://www.trthaber.com/haber/ekonomi/apartman-ve-sitelerde-fazla-aidatin-2027den-dusulmesi-onerisi-968027.html",
+     "ms": {
+      "ses5": 21866,
+      "ses6": 22509
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-turkey-a1224cf8.mp3",
+      "ses6": "2026-12-28/ses6-turkey-a1224cf8.mp3"
+     }
+    },
+    {
+     "id": "c19b7ff7",
+     "title": "Muradiye Afet Bölgesi İlan Edildi",
+     "text": "Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından kırsal ve merkez mahallelerin tamamı genel hayata etkili afet bölgesi ilan edildi. Bölgede hasar tespit çalışmaları tamamlandı.",
+     "tone": "agir",
+     "source": "TRT Haber Gündem",
+     "url": "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
+     "ms": {
+      "ses5": 17531,
+      "ses6": 18091
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-turkey-c19b7ff7.mp3",
+      "ses6": "2026-12-28/ses6-turkey-c19b7ff7.mp3"
+     }
+    },
+    {
+     "id": "12322735",
+     "title": "Ara Tatil Açıklaması",
+     "text": "Milli Eğitim Bakanı Yusuf Tekin, şu an için ara tatilleri kaldırmanın gündemlerinde olmadığını açıkladı. Bakanlık, akademik takvimde Ramazan Bayramı ile ikinci yarıyıl ara tatilini birleştirdi.",
+     "tone": "notr",
+     "source": "TRT Haber Gündem",
+     "url": "https://www.trthaber.com/haber/gundem/bakan-tekin-su-an-icin-ara-tatilleri-kaldirmak-gundemimizde-yok-968059.html",
+     "ms": {
+      "ses5": 17730,
+      "ses6": 18266
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-turkey-12322735.mp3",
+      "ses6": "2026-12-28/ses6-turkey-12322735.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Tarım ve Orman Bakanlığı, yılbaşı öncesinde güvenilir gıda için 81 ilde denetimlerini sürdürüyor.",
+    "ms": {
+     "ses5": 8455,
+     "ses6": 8713
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-turkey-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-turkey-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2261,
+    "ses6": 2304
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-turkey.mp3",
+    "ses6": "2026-12-28/ses6-turkey.mp3"
+   }
+  },
+  {
+   "id": "world",
+   "title": "Dünya Gündemi",
+   "items": [
+    {
+     "id": "ccfc1d73",
+     "title": "Hürmüz Boğazı'nda tanker patlamaları",
+     "text": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan 3 petrol tankerinde patlama meydana geldiğini bildirdi. Bölgede bugüne kadar 112'den fazla geminin hasar gördüğü açıklandı.",
+     "tone": "agir",
+     "source": "TRT Haber Dünya",
+     "url": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi-968088.html",
+     "ms": {
+      "ses5": 17680,
+      "ses6": 18229
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-world-ccfc1d73.mp3",
+      "ses6": "2026-12-28/ses6-world-ccfc1d73.mp3"
+     }
+    },
+    {
+     "id": "081363be",
+     "title": "Brent petrolün varil fiyatı",
+     "text": "Uluslararası piyasalarda Brent petrolün şubat vadeli varil fiyatı 90,88 dolar seviyesinde işlem görüyor. Küresel piyasalardaki bu rakam yatırımcılar tarafından yakından izleniyor.",
+     "tone": "notr",
+     "source": "TRT Haber Dünya",
+     "url": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9088-dolardan-islem-goruyor-968086.html",
+     "ms": {
+      "ses5": 18361,
+      "ses6": 18936
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-world-081363be.mp3",
+      "ses6": "2026-12-28/ses6-world-081363be.mp3"
+     }
+    },
+    {
+     "id": "bda3ea84",
+     "title": "Japonya'da veri sızıntısı iddiası",
+     "text": "Japonya'da bu yıl şirket sistemlerine yönelik yetkisiz erişimler nedeniyle 640 milyona yakın kişisel veri kaydının sızdırılmış olabileceği belirtildi. Konuyla ilgili incelemeler sürüyor.",
+     "tone": "notr",
+     "source": "TRT Haber Dünya",
+     "url": "https://www.trthaber.com/haber/dunya/japonyada-2026da-640-milyona-yakin-kisisel-veri-kaydinin-sizdirilmis-olabilecegi-belirtildi-968094.html",
+     "ms": {
+      "ses5": 18071,
+      "ses6": 18652
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-world-bda3ea84.mp3",
+      "ses6": "2026-12-28/ses6-world-bda3ea84.mp3"
+     }
+    },
+    {
+     "id": "d9821048",
+     "title": "Bolivya'da sıcak hava dalgası can aldı",
+     "text": "Bolivya Devlet Başkanı, El Nino doğa olayıyla bağlantılı sıcak hava dalgası nedeniyle ülkenin güneyinde 13 kişinin hayatını kaybettiğini açıkladı. Yetkililer halkı artan sıcaklıklar konusunda uyardı.",
+     "tone": "agir",
+     "source": "TRT Haber Dünya",
+     "url": "https://www.trthaber.com/haber/dunya/bolivyada-el-nino-kaynakli-sicak-hava-dalgasinda-13-kisi-hayatini-kaybetti-968074.html",
+     "ms": {
+      "ses5": 19095,
+      "ses6": 19707
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-world-d9821048.mp3",
+      "ses6": "2026-12-28/ses6-world-d9821048.mp3"
+     }
+    },
+    {
+     "id": "e8edb702",
+     "title": "Vodafone'a siber saldırı düzenlendi",
+     "text": "Telekomünikasyon şirketi Vodafone, İngiltere'de siber saldırıya uğradığını duyurdu. Yaşanan olaydan 25 bine kadar müşterinin etkilendiği ve bazı sınırlı bilgilere erişildiği açıklandı.",
+     "tone": "notr",
+     "source": "TRT Haber Dünya",
+     "url": "https://www.trthaber.com/haber/dunya/vodafonea-siber-saldiri-25-bine-kadar-musteri-etkilendi-968075.html",
+     "ms": {
+      "ses5": 18106,
+      "ses6": 18681
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-world-e8edb702.mp3",
+      "ses6": "2026-12-28/ses6-world-e8edb702.mp3"
+     }
+    },
+    {
+     "id": "c4787d4b",
+     "title": "Kongo'da Ebola vakaları arttı",
+     "text": "Kongo Demokratik Cumhuriyeti'nde açıklanan resmi verilere göre ülkedeki Ebola salgınında doğrulanmış vaka sayısı 14 bini aştı. Sağlık ekipleri bölgedeki durumu kontrol altına almak için çalışıyor.",
+     "tone": "agir",
+     "source": "TRT Haber Dünya",
+     "url": "https://www.trthaber.com/haber/dunya/kongo-demokratik-cumhuriyetinde-ebola-vakalari-14-bini-asti-968076.html",
+     "ms": {
+      "ses5": 18288,
+      "ses6": 18865
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-world-c4787d4b.mp3",
+      "ses6": "2026-12-28/ses6-world-c4787d4b.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Brent petrolün şubat vadeli varil fiyatı international piyasalarda 90,88 dolar seviyesinde bulunuyor.",
+    "ms": {
+     "ses5": 9547,
+     "ses6": 9841
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-world-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-world-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2134,
+    "ses6": 2176
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-world.mp3",
+    "ses6": "2026-12-28/ses6-world.mp3"
+   }
+  },
+  {
+   "id": "stocks",
+   "title": "Ekonomi & Borsa",
+   "items": [
+    {
+     "id": "734d2bc6",
+     "title": "Aselsan ile Tusaş arasında yeni sözleşme",
+     "text": "ASELSAN ve Türk Havacılık ve Uzay Sanayii arasında toplam 549 milyon 294 bin 621 dolar tutarında yeni sözleşmeler imzalandı. Bu anlaşma şirketlerin savunma alanındaki ortak projelerini ve finansal büyüklüğünü doğrudan destekliyor.",
+     "tone": "notr",
+     "source": "CNN Türk Ekonomi",
+     "url": "https://www.cnnturk.com/ekonomi/aselsan-ve-tusas-arasinda-549-milyon-dolarlik-anlasma-3514547",
+     "ms": {
+      "ses5": 25284,
+      "ses6": 26088
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-734d2bc6.mp3",
+      "ses6": "2026-12-28/ses6-stocks-734d2bc6.mp3"
+     }
+    },
+    {
+     "id": "25449720",
+     "title": "Megaspeed şirketine 162 milyon dolarlık suç iddiası",
+     "text": "Singapur'da mahkeme, eski Nvidia müşterisi olan Megaspeed şirketini suç gelirleriyle alındığı iddia edilen 161 milyon 84 bin dolar değerindeki 576 adet Nvidia tabanlı sunucunun transferine karıştığı gerekçesiyle suçladı. Bu gelişme şirketin tedarik zinciri operasyonları açısından önem taşıyor.",
+     "tone": "notr",
+     "source": "CNBC Technology",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "ticker": "NVDA",
+     "ms": {
+      "ses5": 29209,
+      "ses6": 30054
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-25449720.mp3",
+      "ses6": "2026-12-28/ses6-stocks-25449720.mp3"
+     }
+    },
+    {
+     "id": "c872b58f",
+     "title": "Altın fiyatlarında çip ve ticaret gerilimi düşüşü",
+     "text": "ABD ile Çin arasında yaşanabilecek yeni bir ticaret gerilimi endişesi, altın fiyatlarında yüzde 1,5 oranında düşüşe yol açtı. Bu gelişmeler sonucunda ons altın 3 bin 585 dolar seviyelerine geriledi.",
+     "tone": "notr",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/altinda-da-cip-gerilimi-3799003",
+     "ms": {
+      "ses5": 21612,
+      "ses6": 22302
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-c872b58f.mp3",
+      "ses6": "2026-12-28/ses6-stocks-c872b58f.mp3"
+     }
+    },
+    {
+     "id": "ad0c6807",
+     "title": "Ekonomik güven endeksinde aralık ayında gerileme",
+     "text": "Ekonomik güven endeksi aralık ayında bir önceki aya göre yüzde 2,6 oranında azalarak 95,9 değerine geriledi. Endeks bu düşüşle birlikte yaklaşık son 2,5 yılın en düşük seviyesine indi.",
+     "tone": "notr",
+     "source": "CNBC-e",
+     "url": "https://www.cnbce.com/veriler/ekonomik-guven-endeksi-2026nin-son-ayinda-geriledi-4-aydir-geriliyor-h44953",
+     "ms": {
+      "ses5": 21471,
+      "ses6": 22161
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-ad0c6807.mp3",
+      "ses6": "2026-12-28/ses6-stocks-ad0c6807.mp3"
+     }
+    },
+    {
+     "id": "f4e57002",
+     "title": "TCMB araştırmacılarından yapay zeka ihracatı uyarısı",
+     "text": "Türkiye Cumhuriyet Merkez Bankası araştırmacılarının analizine göre, yapay zeka yatırımlarındaki hızlı artış küresel mal ticaretinin yapısını değiştirirken Türkiye bu ivmeden yeterince yararlanamıyor. Bu durum ülkenin dış ticaret yapısındaki dönüşüm ihtiyacını gözler önüne seriyor.",
+     "tone": "notr",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/tcmb-arastirmacilarindan-yapay-zeka-ihracati-uyarisi-3799005",
+     "ms": {
+      "ses5": 27098,
+      "ses6": 27940
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-f4e57002.mp3",
+      "ses6": "2026-12-28/ses6-stocks-f4e57002.mp3"
+     }
+    },
+    {
+     "id": "4552996f",
+     "title": "Tasfiye edilen yatırım fonlarında ödemeler yapıldı",
+     "text": "Sermaye Piyasası Kurulu, tasfiyesine karar verilen 131 yatırım fonundan 123 tanesinde 25 Aralık itibarıyla toplam 444 bin 995 tekil yatırımcıya 199,5 milyar TL ödeme yapıldığını açıkladı. Ödemelerin 78,4 milyar TL'si olağan, 121,1 milyar TL'si ise olağanüstü tasfiye kapsamında gerçekleştirildi.",
+     "tone": "notr",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033",
+     "ms": {
+      "ses5": 34469,
+      "ses6": 35422
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-4552996f.mp3",
+      "ses6": "2026-12-28/ses6-stocks-4552996f.mp3"
+     }
+    },
+    {
+     "id": "9831d22a",
+     "title": "Beyaz eşya sektöründe ihracat azaldı ithalat arttı",
+     "text": "Beyaz eşya sektörünün ihracatı yılın ilk 11 aylık döneminde yüzde 15 oranında geriledi. Aynı dönemde sektörün toplam satış hacmi de yüzde 11 düşüşle 25 milyon adede geriledi.",
+     "tone": "notr",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/beyaz-esya-sektoru-daralmaya-devam-etti-3799013",
+     "ms": {
+      "ses5": 19160,
+      "ses6": 19755
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-9831d22a.mp3",
+      "ses6": "2026-12-28/ses6-stocks-9831d22a.mp3"
+     }
+    },
+    {
+     "id": "bbf74cd2",
+     "title": "2027 yılı yatırım tercihleri ve borsa öngörüsü",
+     "text": "Sertaç Ekeke, 2027 yılının ilk üç aylık döneminde mevduatın öne çıkacağını belirtti. Borsada 10 bin 600 puan seviyesine dikkat çeken uzman, altın ve emtianın portföylerdeki toplam ağırlığının yüzde 10 oranını aşmamasını önerdi.",
+     "tone": "notr",
+     "source": "CNBC-e",
+     "url": "https://www.cnbce.com/borsa/2027de-para-nereye-yatirilmali-sertac-ekeke-ilk-uc-ayin-favorisini-acikladi-g44951",
+     "ms": {
+      "ses5": 23694,
+      "ses6": 24440
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-bbf74cd2.mp3",
+      "ses6": "2026-12-28/ses6-stocks-bbf74cd2.mp3"
+     }
+    },
+    {
+     "id": "924be641",
+     "title": "Milyarderlerin 2027 yılındaki ilk yatırım tercihi hisse",
+     "text": "UBS tarafından 111 milyarderle gerçekleştirilen araştırmaya göre, katılımcıların yüzde 54'ü önümüzdeki 12 aylık süreçte gelişmiş ülke hisse senetlerine yönelik yatırımlarını artırmayı planlıyor. Bu tercih küresel sermaye akımlarının yönünü etkiliyor.",
+     "tone": "notr",
+     "source": "CNBC-e",
+     "url": "https://www.cnbce.com/piyasalar/milyarderlerin-2027-yatirim-tercihleri-belli-oldu-ilk-sirada-hisse-senetleri-var-g44962",
+     "ms": {
+      "ses5": 25692,
+      "ses6": 26499
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-924be641.mp3",
+      "ses6": "2026-12-28/ses6-stocks-924be641.mp3"
+     }
+    },
+    {
+     "id": "5eaa6c5f",
+     "title": "Samsung şirketine tedarikçi kaynaklı siber saldırı",
+     "text": "Samsung, tedarikçilerinden birinin siber saldırıya uğramasının ardından bir güvenlik ihlaliyle karşı karşıya kaldı. Saldırganlar ele geçirdikleri güvenlik sertifikasıyla şirketin sistemlerine sızarak çalışanlara ait kişisel verileri ele geçirdi.",
+     "tone": "notr",
+     "source": "Ekonomim",
+     "url": "https://www.ekonomim.com/sirketler/samsunga-siber-saldiri-calisanlara-ait-bilgiler-ele-gecirildi-haberi-940189",
+     "ms": {
+      "ses5": 23672,
+      "ses6": 24425
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-5eaa6c5f.mp3",
+      "ses6": "2026-12-28/ses6-stocks-5eaa6c5f.mp3"
+     }
+    },
+    {
+     "id": "403512fd",
+     "title": "Güney Kore'den füze kalkanı ve muhrip teslimatı",
+     "text": "Güney Kore Deniz Kuvvetleri, KDX-III Batch-II projesi kapsamında üretilen ikinci muhrip olan ROKS Dasan Jeong Yak-yong gemisini teslim aldı. Yaklaşık 3,3 milyar dolarlık programın bu adımı ülkenin deniz savunmasını güçlendiriyor.",
+     "tone": "notr",
+     "source": "Ekonomim",
+     "url": "https://www.ekonomim.com/sektorler/savunma-sanayi/seulun-fuze-kalkani-genisliyor-ikinci-jeongjo-the-great-sinifi-muhrip-teslim-edildi-haberi-940190",
+     "ms": {
+      "ses5": 22858,
+      "ses6": 23582
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-403512fd.mp3",
+      "ses6": "2026-12-28/ses6-stocks-403512fd.mp3"
+     }
+    },
+    {
+     "id": "7dba4079",
+     "title": "ABD ordusundan Küba'daki programlara operasyon",
+     "text": "ABD Başkanı Donald Trump, ABD ordusu ve Güney Komutanlığı'nın Küba'nın saldırı İHA'sı ve füze programını hedef alan nokta atışı bir saldırı gerçekleştirdiğini duyurdu. Bu operasyon bölgesel güvenlik dengelerini sarsıyor.",
+     "tone": "agir",
+     "source": "Bloomberg HT",
+     "url": "https://www.bloomberght.com/abd-kuba-ya-saldiri-baslatti-3799025",
+     "ms": {
+      "ses5": 21401,
+      "ses6": 22091
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-stocks-7dba4079.mp3",
+      "ses6": "2026-12-28/ses6-stocks-7dba4079.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Aselsan ile Tusaş arasında toplam 549.294.621 dolar tutarında yeni sözleşmeler imzalandı.",
+    "ms": {
+     "ses5": 11145,
+     "ses6": 11491
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-stocks-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-stocks-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2306,
+    "ses6": 2340
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-stocks.mp3",
+    "ses6": "2026-12-28/ses6-stocks.mp3"
+   }
+  },
+  {
+   "id": "business",
+   "title": "İş Dünyası & Girişim",
+   "items": [
+    {
+     "id": "874089b2",
+     "title": "27 Firmaya Soruşturma Başlatıldı",
+     "text": "Starbucks, Burger King, Simit Sarayı ve Bay Döner dahil olmak üzere toplam 27 firma hakkında soruşturma açıldı. Rekabet veya piyasa koşulları kapsamındaki bu inceleme süreci yakından takip ediliyor.",
+     "tone": "notr",
+     "source": "Ekonomi Gazetesi",
+     "url": "https://www.ekonomigazetesi.com/kose-yazisi/starbucks-burger-king-simit-sarayi-bay-donerin-de-oldugu-27-firmaya-sorusturma-95421",
+     "ms": {
+      "ses5": 19731,
+      "ses6": 20351
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-business-874089b2.mp3",
+      "ses6": "2026-12-28/ses6-business-874089b2.mp3"
+     }
+    },
+    {
+     "id": "40ed0c94",
+     "title": "Magibu AI'dan Yerli Yapay Zeka Modeli",
+     "text": "Dr. Mehmet Ali Bayram tarafından kurulan Magibu AI, 34,3 milyar parametreden oluşan Magibu Melez modelini duyurdu. Türkçe ve İngilizce odaklı geliştirilen bu çok kipli yapay zeka modeli Hugging Face üzerinden erişime açıldı.",
+     "tone": "olumlu",
+     "source": "Webrazzi",
+     "url": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+     "ms": {
+      "ses5": 22928,
+      "ses6": 23650
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-business-40ed0c94.mp3",
+      "ses6": "2026-12-28/ses6-business-40ed0c94.mp3"
+     }
+    },
+    {
+     "id": "ad6f250b",
+     "title": "ABD'den Çin'in Çip Erişimine Kısıtlama",
+     "text": "ABD Başkanı Donald Trump, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacağını açıkladı. İhracat Kontrollerinin Modernizasyonu Yasası Kongre'nin her iki kanadında da oy birliğiyle kabul edildi.",
+     "tone": "notr",
+     "source": "Webrazzi",
+     "url": "https://webrazzi.com/2026/12/25/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasa-tasarisini-imzalayacak/",
+     "ms": {
+      "ses5": 21433,
+      "ses6": 22114
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-business-ad6f250b.mp3",
+      "ses6": "2026-12-28/ses6-business-ad6f250b.mp3"
+     }
+    },
+    {
+     "id": "67bede49",
+     "title": "2027 Yılında Petrol Fiyatlarında Soğuma Beklentisi",
+     "text": "Bu yıl yüzde 50 artan petrol fiyatlarının 2027 yılında soğuma dönemine girmesi öngörülüyor. Brent petrol için yıl genelinde 71 ile 88 dolar aralığında tahminler yapılıyor.",
+     "tone": "notr",
+     "source": "Ekonomi Gazetesi",
+     "url": "https://www.ekonomigazetesi.com/kuresel-ekonomi/2027-petrolde-soguma-yili-olacak-95441",
+     "ms": {
+      "ses5": 20740,
+      "ses6": 21388
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-business-67bede49.mp3",
+      "ses6": "2026-12-28/ses6-business-67bede49.mp3"
+     }
+    },
+    {
+     "id": "d1609d9c",
+     "title": "Elektrikte Serbest Tüketici Limiti Düşüyor",
+     "text": "EPDK kararıyla elektrikte yıllık serbest tüketici limiti 1 Ocak 2027 tarihi itibarıyla 500 kWh seviyesinden 300 kWh rakamına indiriliyor. Bu değişiklik sayesinde daha fazla abone kendi elektrik tedarikçisini seçebilecek.",
+     "tone": "notr",
+     "source": "Log.com.tr",
+     "url": "https://www.log.com.tr/epdk-elektrikte-yillik-serbest-tuketici-limitini-500-kwhten-300-kwhe-dusuruyor/",
+     "ms": {
+      "ses5": 23138,
+      "ses6": 23875
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-business-d1609d9c.mp3",
+      "ses6": "2026-12-28/ses6-business-d1609d9c.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Starbucks, Burger King, Simit Saray ve Bay Döner dahil 27 firma hakkında soruşturma açıldı.",
+    "ms": {
+     "ses5": 8028,
+     "ses6": 8273
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-business-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-business-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2674,
+    "ses6": 2752
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-business.mp3",
+    "ses6": "2026-12-28/ses6-business.mp3"
+   }
+  },
+  {
+   "id": "technology",
+   "title": "Teknoloji & Yapay Zekâ",
+   "items": [
+    {
+     "id": "04619b4e",
+     "title": "Google Gemini Süper Lig'e Sponsor Oldu",
+     "text": "Galatasaray, Beşiktaş ve Fenerbahçe ile Google Gemini arasında iş birliği yapıldı. Bu kapsamda taraftarlar takımlarıyla ilgili güncel bilgilere ulaşabilecek.",
+     "tone": "notr",
+     "source": "Donanım Haber",
+     "url": "https://www.donanimhaber.com/google-gemini-super-lige-geliyor--214722",
+     "ms": {
+      "ses5": 16148,
+      "ses6": 16655
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-technology-04619b4e.mp3",
+      "ses6": "2026-12-28/ses6-technology-04619b4e.mp3"
+     }
+    },
+    {
+     "id": "a75ef986",
+     "title": "Samsung'dan 1100 Hz Monitör Paneli",
+     "text": "Samsung Display, dünyanın ilk 1.100 Hz OLED monitör panelini geliştirdi. Yeni panel, Dual Mode teknolojisiyle iki farklı yenileme hızı sunuyor.",
+     "tone": "notr",
+     "source": "Donanım Haber",
+     "url": "https://www.donanimhaber.com/samsung-dunyanin-ilk-1100-hz-qd-oled-monitor-panelini-tanitti--214715",
+     "ms": {
+      "ses5": 15102,
+      "ses6": 15576
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-technology-a75ef986.mp3",
+      "ses6": "2026-12-28/ses6-technology-a75ef986.mp3"
+     }
+    },
+    {
+     "id": "630830c6",
+     "title": "Gmail İki Özelliğini Kaldırıyor",
+     "text": "Google, Ocak 2027'de web sürümündeki 'Diğer hesaplardaki postaları kontrol et' ve 'Gmailify' özelliklerini sonlandıracak. Değişiklik farklı servisleri Gmail üzerinden yöneten kullanıcıları etkileyecek.",
+     "tone": "notr",
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/google-gmail-iki-ozellik-fisini-cekiyor-h231259.html",
+     "ms": {
+      "ses5": 18895,
+      "ses6": 19484
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-technology-630830c6.mp3",
+      "ses6": "2026-12-28/ses6-technology-630830c6.mp3"
+     }
+    },
+    {
+     "id": "80d27139",
+     "title": "iPhone 18 Serisi İçin Sızan Tarih",
+     "text": "Sızdırılan bilgilere göre Apple, standart iPhone 18, iPhone 18e ve ikinci nesil iPhone Air modellerini 10 Mart 2027 tarihinde tanıtabilir. Sızıntı tarihinin lansmanı mı yoksa satış çıkışını mı işaret ettiği net değil.",
+     "tone": "notr",
+     "source": "Webtekno",
+     "url": "https://www.webtekno.com/iphone-18-18e-air-2-tanitilacagi-tarih-belli-oldu-h231256.html",
+     "ticker": "AAPL",
+     "ms": {
+      "ses5": 22203,
+      "ses6": 22914
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-technology-80d27139.mp3",
+      "ses6": "2026-12-28/ses6-technology-80d27139.mp3"
+     }
+    },
+    {
+     "id": "3305feeb",
+     "title": "Huawei Nova 17 SE Batarya Rekoru",
+     "text": "Huawei Nova 17 SE, 12.000 mAh batarya kapasitesiyle markanın akıllı telefon rekorunu kırmaya hazırlanıyor. Ocak ayında tanıtılması beklenen model pil rekabetini değiştirecek.",
+     "tone": "notr",
+     "source": "Donanım Haber",
+     "url": "https://www.donanimhaber.com/huawei-nova-17-se-12-000-mah-bataryasiyla-rekor-kirabilir--214714",
+     "ms": {
+      "ses5": 18377,
+      "ses6": 18957
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-technology-3305feeb.mp3",
+      "ses6": "2026-12-28/ses6-technology-3305feeb.mp3"
+     }
+    },
+    {
+     "id": "8e170930",
+     "title": "Google Gemini İçin Güvenlik Önlemi",
+     "text": "Google, yapay zekâ modeli Gemini'ın kriptografiyi zayıflatmasını önlemek amacıyla koruyucu önlemler eklediğini açıkladı. Şirket güvenlik adına model yeteneklerini kısıtlıyor.",
+     "tone": "notr",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "ms": {
+      "ses5": 17003,
+      "ses6": 17547
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-technology-8e170930.mp3",
+      "ses6": "2026-12-28/ses6-technology-8e170930.mp3"
+     }
+    },
+    {
+     "id": "bd7d7bd9",
+     "title": "Galaxy Z Fold 9'a S Pen Desteği",
+     "text": "Samsung Notes kodlarında Fold 9 serisinin model ön eki F98 görüldü. Fold 7 ve Fold 8'de bulunmayan kalem desteğinin Ultra telefonlardaki altyapıyla gelebileceği belirtiliyor.",
+     "tone": "notr",
+     "source": "ShiftDelete.Net",
+     "url": "https://shiftdelete.net/galaxy-z-fold-9-s-pen-destegi-samsung-notes",
+     "ms": {
+      "ses5": 19052,
+      "ses6": 19652
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-technology-bd7d7bd9.mp3",
+      "ses6": "2026-12-28/ses6-technology-bd7d7bd9.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Galatasaray, Beşiktaş ve Fenerbahçe, taraftarların güncel bilgi alması için Google Gemini ile iş birliği yaptı.",
+    "ms": {
+     "ses5": 8989,
+     "ses6": 9265
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-technology-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-technology-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2641,
+    "ses6": 2706
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-technology.mp3",
+    "ses6": "2026-12-28/ses6-technology.mp3"
+   }
+  },
+  {
+   "id": "robotics",
+   "title": "Robotik",
+   "items": [
+    {
+     "id": "a7a4f661",
+     "title": "Robot Cilt Yapısı",
+     "text": "Michigan Üniversitesinden mühendisler, tek bir yapışkan notun ağırlığını hissedebilen ve su doldukça ağırlaşan bardağı kavramak için gereken kuvveti ayarlayabilen yeni bir robot derisi geliştirdi. Bu yenilikçi deri teknolojisi, hassas nesne kontrolünde önemli bir adım sunuyor.",
+     "tone": "notr",
+     "source": "Tech Xplore Robotics",
+     "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
+     "ms": {
+      "ses5": 22953,
+      "ses6": 23653
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-robotics-a7a4f661.mp3",
+      "ses6": "2026-12-28/ses6-robotics-a7a4f661.mp3"
+     }
+    },
+    {
+     "id": "3d47c233",
+     "title": "Tekerlekli Tabanlı Robotlar",
+     "text": "Pek çok robotik şirketi, sürekli denge kurma riskini ve karmaşayı azaltmak için bacaklı insansı robotlar yerine tekerlekli tabana sahip üst gövdeli tasarımlara yöneliyor. Bu yaklaşım, karmaşık ev ortamları için ideal olmasaም da ticari alanlarda güvenliği artırmayı hedefliyor.",
+     "tone": "notr",
+     "source": "IEEE Spectrum Robotics",
+     "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+     "ms": {
+      "ses5": 23633,
+      "ses6": 24379
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-robotics-3d47c233.mp3",
+      "ses6": "2026-12-28/ses6-robotics-3d47c233.mp3"
+     }
+    },
+    {
+     "id": "4e19f288",
+     "title": "Buz Üstünde Kayan Drone",
+     "text": "İsviçre merkezli Voliro şirketi tarafından geliştirilen Voliro T denetim dronu, Zürih'teki bir buz pistinde paten veya tekerlek olmaksızın kaymayı başardı. Takviyeli öğrenmeyle eğitilen drone, temas noktasını kaydırarak üç günlük simülasyon sonucunda bu başarıya ulaştı.",
+     "tone": "notr",
+     "source": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/voliro-t-drone-ice-rink-skating",
+     "ms": {
+      "ses5": 23244,
+      "ses6": 23969
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-robotics-4e19f288.mp3",
+      "ses6": "2026-12-28/ses6-robotics-4e19f288.mp3"
+     }
+    },
+    {
+     "id": "70569af6",
+     "title": "Hava Hokeyi Robotu",
+     "text": "Amatör bir mühendis olan Xander Naumenko, kızılötesi kamera ve dört motorlu kablo sistemi kullanarak profesyonel bir hava hokeyi oyuncusunu 7-0 yenen bir robot inşa etti. Yaklaşık 8 ayda tamamlanan bu sistem, paletin oyun alanında istenen konuma taşınmasını sağlıyor.",
+     "tone": "notr",
+     "source": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals",
+     "ms": {
+      "ses5": 23271,
+      "ses6": 23975
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-robotics-70569af6.mp3",
+      "ses6": "2026-12-28/ses6-robotics-70569af6.mp3"
+     }
+    },
+    {
+     "id": "3d2ac2f8",
+     "title": "Robotik Üçüncü Başparmak",
+     "text": "Araştırmacılar, insanların ekstra bir robotik başparlaktan gelen duyusal bilgileri neredeyse anında kendi beden haritalarına entegre edebildiğini kanıtladı. Bu durum, insan beyninin yeni organlara ve robotik uzuvlara ne kadar hızlı uyum sağlayabildiğini gösteriyor.",
+     "tone": "notr",
+     "source": "Tech Xplore Robotics",
+     "url": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html",
+     "ms": {
+      "ses5": 23013,
+      "ses6": 23739
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-robotics-3d2ac2f8.mp3",
+      "ses6": "2026-12-28/ses6-robotics-3d2ac2f8.mp3"
+     }
+    },
+    {
+     "id": "2db5daed",
+     "title": "Çin'in Robotik Düzenlemeleri",
+     "text": "Çin Ticaret Bakanlığı, belirli bacaklı robotlar, entegre eklemler ve navigasyon yazılımları için ihracat kontrolleri getirdi. 29 Aralık itibarıyla yürürlüğe giren kurallar, saatte 20 kilometre hız yapabilen veya 30 santimetrelik engelleri aşabilen sistemleri kapsıyor.",
+     "tone": "notr",
+     "source": "Robohub",
+     "url": "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
+     "ms": {
+      "ses5": 23197,
+      "ses6": 23780
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-robotics-2db5daed.mp3",
+      "ses6": "2026-12-28/ses6-robotics-2db5daed.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Michigan Üniversitesi mühendisleri, ağırlık hissedebilen ve nesne kavramak için kuvvet ayarlayabilen robot derisi geliştirdi.",
+    "ms": {
+     "ses5": 10001,
+     "ses6": 10310
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-robotics-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-robotics-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 1841,
+    "ses6": 1885
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-robotics.mp3",
+    "ses6": "2026-12-28/ses6-robotics.mp3"
+   }
+  },
+  {
+   "id": "sports",
+   "title": "Spor",
+   "items": [
+    {
+     "id": "ff84652a",
+     "title": "Ömer Kutluay El Clasico Tarihine Geçti",
+     "text": "Milli basketbolcu Ömer Kutluay, Real Madrid formasıyla Barcelona karşısında sahaya çıkarak El Clasico tarihinde forma giyen en genç üçüncü basketbolcu unvanını elde etti. Genç sporcu böylece kariyerinde önemli bir kilometre taşını geride bıraktı.",
+     "tone": "olumlu",
+     "source": "Sabah Spor",
+     "url": "https://www.sabah.com.tr/spor/basketbol/2026/12/27/milli-basketbolcu-omer-kutluay-el-clasico-tarihine-gecti",
+     "ms": {
+      "ses5": 22363,
+      "ses6": 23081
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-sports-ff84652a.mp3",
+      "ses6": "2026-12-28/ses6-sports-ff84652a.mp3"
+     }
+    },
+    {
+     "id": "904aa50e",
+     "title": "Galatasaray Yunus Akgün Teklifini Reddetti",
+     "text": "Galatasaray forması giyen Yunus Akgün için Rus ekibi Zenit tarafından 30 milyon euroluk transfer teklifi yapıldı. Sarı-kırmızılı yönetim bu teklife olumsuz yanıt verirken, milli futbolcunun sergilediği duruş da dikkat çekti.",
+     "tone": "notr",
+     "source": "CNN Türk Spor",
+     "url": "https://www.cnnturk.com/spor/futbol/yunus-akgune-rusyadan-30-milyon-euroluk-teklif-galatasaray-kararini-verdi-3514078",
+     "ms": {
+      "ses5": 21273,
+      "ses6": 21942
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-sports-904aa50e.mp3",
+      "ses6": "2026-12-28/ses6-sports-904aa50e.mp3"
+     }
+    },
+    {
+     "id": "d6cd1c77",
+     "title": "Alperen Şengün 36 Sayı Attı Ancak Yetmedi",
+     "text": "Amerikan Basketbol Ligi'nde Houston Rockets forması giyen milli basketbolcu Alperen Şengün, karşılaşmada 36 sayı kaydetti. Ancak bu skora rağmen takımı Oklahoma City Thunder karşısında sahadan 119-102 mağlup ayrıldı.",
+     "tone": "notr",
+     "source": "Sabah Spor",
+     "url": "https://www.sabah.com.tr/spor/basketbol/2026/12/28/alperen-sengunun-attigi-36-sayi-galibiyete-yetmedi",
+     "ms": {
+      "ses5": 22067,
+      "ses6": 22763
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-sports-d6cd1c77.mp3",
+      "ses6": "2026-12-28/ses6-sports-d6cd1c77.mp3"
+     }
+    },
+    {
+     "id": "2ef1f5aa",
+     "title": "Jordan Loyd Olympiakos Kadrosuna Katıldı",
+     "text": "Anadolu Efes ile yolları ayrılan ABD'li basketbolcu Jordan Loyd, kariyerine Yunanistan ekibi Olympiakos'ta devam edecek. Oyuncu yeni takımıyla anlaşmaya vararak kadroya dahil oldu.",
+     "tone": "notr",
+     "source": "Hürriyet Spor",
+     "url": "https://www.hurriyet.com.tr/sporarena/olympiakos-anadolu-efesten-jordan-loydu-kadrosuna-katti-43428667",
+     "ms": {
+      "ses5": 17873,
+      "ses6": 18434
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-sports-2ef1f5aa.mp3",
+      "ses6": "2026-12-28/ses6-sports-2ef1f5aa.mp3"
+     }
+    },
+    {
+     "id": "9e645d0f",
+     "title": "Kadınlar Türkiye Kupası Finali Ertelendi",
+     "text": "Halkbank Kadınlar Türkiye Kupası finalinde Galatasaray ile Fenerbahçe karşı karşıya geldi. Mücadele, tribünlerdeki taraftarların çıkardığı olaylar sebebiyle yarıda kalarak ertelendi.",
+     "tone": "agir",
+     "source": "Hürriyet Spor",
+     "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-fenerbahce-arasinda-olayli-final-aziz-yildirim-tribune-cikti-derbi-ertelendi-43428970",
+     "ms": {
+      "ses5": 18318,
+      "ses6": 18895
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-sports-9e645d0f.mp3",
+      "ses6": "2026-12-28/ses6-sports-9e645d0f.mp3"
+     }
+    },
+    {
+     "id": "6628d580",
+     "title": "Fenerbahçe Mert Hakan Yandaş ile Yollarını Ayırdı",
+     "text": "Fenerbahçe kulübü, futbolcu Mert Hakan Yandaş ile olan sözleşmesinin karşılıklı anlaşma sağlanarak feshedildiğini duyurdu. Tecrübeli oyuncu böylece kulübe veda etti.",
+     "tone": "notr",
+     "source": "Hürriyet Spor",
+     "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-mert-hakan-yandas-ile-yollar-ayrildi-43428873",
+     "ms": {
+      "ses5": 17041,
+      "ses6": 17591
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-sports-6628d580.mp3",
+      "ses6": "2026-12-28/ses6-sports-6628d580.mp3"
+     }
+    },
+    {
+     "id": "ee1a70fe",
+     "title": "Fenerbahçe Tarfin Panathinaikos'u Ağırlayacak",
+     "text": "EuroLeague'in 20. haftasında Fenerbahçe Tarfin, yarın yani 29 Aralık Salı günü Yunanistan temsilcisi Panathinaikos AKTOR ile kendi sahasında karşılaşacak. Mücadele için hazırlıklar sürüyor.",
+     "tone": "notr",
+     "source": "Sabah Spor",
+     "url": "https://www.sabah.com.tr/spor/basketbol/2026/12/28/fenerbahce-tarfin-euroleaguede-panathinaikosu-agirlayacak",
+     "ms": {
+      "ses5": 20146,
+      "ses6": 20790
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-sports-ee1a70fe.mp3",
+      "ses6": "2026-12-28/ses6-sports-ee1a70fe.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Ömer Kutluay, Real Madrid formasıyla Barcelona'ya karşı oynayarak El Clasico tarihinde forma giyen en genç üçüncü basketbolcu oldu.",
+    "ms": {
+     "ses5": 10017,
+     "ses6": 10327
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-sports-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-sports-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 1813,
+    "ses6": 1857
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-sports.mp3",
+    "ses6": "2026-12-28/ses6-sports.mp3"
+   }
+  },
+  {
+   "id": "science",
+   "title": "Bilim & Uzay",
+   "items": [
+    {
+     "id": "3f04a29f",
+     "title": "İspanya'da Tarihi Mezarlar",
+     "text": "İspanya'nın güneyinde keşfedilen antik mezarlar, devasa toplu gömüt anıtlarının bilinenden çok daha uzun süre kullanıldığını ortaya koydu. Araştırmacılar, bu yapıların Tunç Çağı'nda inşa edilmiş olabileceğini düşünüyor.",
+     "tone": "notr",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+     "ms": {
+      "ses5": 19248,
+      "ses6": 19850
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-science-3f04a29f.mp3",
+      "ses6": "2026-12-28/ses6-science-3f04a29f.mp3"
+     }
+    },
+    {
+     "id": "c8e93c1f",
+     "title": "Antilop Kalıntısı Sırrı",
+     "text": "Kuzey Çin'de 30 yıl önce bir köylünün kum kazarken bulduğu antilop kafatası kalıntıları, nesli tükenmiş iki farklı türün aslında tek bir tür olabileceğini gösterdi.",
+     "tone": "notr",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+     "ms": {
+      "ses5": 15031,
+      "ses6": 15504
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-science-c8e93c1f.mp3",
+      "ses6": "2026-12-28/ses6-science-c8e93c1f.mp3"
+     }
+    },
+    {
+     "id": "244d6c11",
+     "title": "Neandertal Yamyamlığı İddiası",
+     "text": "Science Advances dergisinde yayımlanan yeni bir çalışma, Neandertallerin kendi türlerini yediğine dair yaygın inanışın yeniden gözden geçirilmesi gerektiğini ortaya koydu. Antik kemikler üzerinde incelemeler yapan araştırmacılar, bu konudaki eski kabullerin değişebileceğini belirtiyor.",
+     "tone": "notr",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+     "ms": {
+      "ses5": 24178,
+      "ses6": 24943
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-science-244d6c11.mp3",
+      "ses6": "2026-12-28/ses6-science-244d6c11.mp3"
+     }
+    },
+    {
+     "id": "f9301212",
+     "title": "Kızılcık ve Dil İlişkisi",
+     "text": "Yaklaşık 4.200 yıl önce Eurasia genelinde iklimi değiştiren bir olay, Fince ve Macarca gibi dillerin kökeni olan erken Ural dillerinin yayılmasında etkili olmuş olabilir.",
+     "tone": "notr",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+     "ms": {
+      "ses5": 16068,
+      "ses6": 16574
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-science-f9301212.mp3",
+      "ses6": "2026-12-28/ses6-science-f9301212.mp3"
+     }
+    },
+    {
+     "id": "8a4e4264",
+     "title": "Papağanlar ve Yunuslarda Neşe",
+     "text": "Proceedings of the National Academy of Sciences dergisinde yayımlanan ve Kaliforniya Üniversitesi Santa Barbara ile diğer kurumlardan araştırmacıların yürüttüğü proje, uzak akraba türlerin oyun dışındaki sevinç ifadelerini karşılaştırdı.",
+     "tone": "notr",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+     "ms": {
+      "ses5": 20569,
+      "ses6": 21165
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-science-8a4e4264.mp3",
+      "ses6": "2026-12-28/ses6-science-8a4e4264.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "İspanya'nın güneyinde keşfedilen antik mezarlar, devasa toplu gömüt anıtlarının çok daha uzun süre kullanıldığını gösterdi.",
+    "ms": {
+     "ses5": 9566,
+     "ses6": 9860
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-science-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-science-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2101,
+    "ses6": 2134
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-science.mp3",
+    "ses6": "2026-12-28/ses6-science.mp3"
+   }
+  },
+  {
+   "id": "health",
+   "title": "Sağlık & Yaşam",
+   "items": [
+    {
+     "id": "5a1d7621",
+     "title": "Alzheimer riskine karşı yumurta tüketimi",
+     "text": "Altmış beş yaş üzerindeki 39 bin kişinin 15 yıl boyunca incelendiği araştırma, düzenli yumurta tüketenlerde Alzheimer riskinin daha düşük olduğunu gösterdi. Uzmanlar bu besinin korunma sürecindeki rolüne dikkat çekiyor.",
+     "tone": "notr",
+     "source": "Sabah Sağlık",
+     "url": "https://www.sabah.com.tr/saglik/2026/12/28/alzheimera-karsi-duzenli-yumurta-tuketin",
+     "ms": {
+      "ses5": 21009,
+      "ses6": 21681
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-health-5a1d7621.mp3",
+      "ses6": "2026-12-28/ses6-health-5a1d7621.mp3"
+     }
+    },
+    {
+     "id": "524241e4",
+     "title": "Kolon kanseri tanısında yapay zeka dönemi",
+     "text": "Cenevre Üniversitesi'ndeki bilim insanları, insan bağırsağındaki mikroorganizmaların değişimini baz alarak kolon kanseri tespiti için yapay zeka destekli yeni bir yöntem geliştirdi. Bu çalışma teşhis süreçlerine farklı bir boyut kazandırıyor.",
+     "tone": "notr",
+     "source": "Sabah Sağlık",
+     "url": "https://www.sabah.com.tr/saglik/2026/12/28/kolon-kanserinde-yeni-umut",
+     "ms": {
+      "ses5": 22333,
+      "ses6": 23043
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-health-524241e4.mp3",
+      "ses6": "2026-12-28/ses6-health-524241e4.mp3"
+     }
+    },
+    {
+     "id": "9b6ec6cf",
+     "title": "Grip ve solunum yolu hastalıklarında kritik uyarı",
+     "text": "Kış mevsimiyle birlikte influenza ve Covid-19 vakalarında artış görülürken uzmanlar ilk kırk sekiz saatin önemini vurguluyor. Enfeksiyon hastalıkları uzmanları zatürre riskine karşı hastaların vakit kaybetmeden başvurması gerektiğini belirtiyor.",
+     "tone": "notr",
+     "source": "Sabah Sağlık",
+     "url": "https://www.sabah.com.tr/saglik/2026/12/27/gripte-ilk-48-saat-kritik",
+     "ms": {
+      "ses5": 23770,
+      "ses6": 24519
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-health-9b6ec6cf.mp3",
+      "ses6": "2026-12-28/ses6-health-9b6ec6cf.mp3"
+     }
+    },
+    {
+     "id": "31018b56",
+     "title": "Hafıza kaybı ve bağırsak bakterisi ilişkisi",
+     "text": "ABD'de gerçekleştirilen yeni bir araştırma, bağırsakların beyin için bir uzaktan kumanda gibi çalışarak yaşlılıkla ortaya çıkan hafıza kaybını doğrudan yönetebildiğini ortaya koydu. Bilim insanları bu bağlantının yeni yöntemler sunabileceğini ifade ediyor.",
+     "tone": "notr",
+     "source": "Sabah Sağlık",
+     "url": "https://www.sabah.com.tr/saglik/2026/12/27/hafiza-kaybini-bagirsak-bakterisi-cozebilir",
+     "ms": {
+      "ses5": 23536,
+      "ses6": 24278
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-health-31018b56.mp3",
+      "ses6": "2026-12-28/ses6-health-31018b56.mp3"
+     }
+    },
+    {
+     "id": "e16c4b03",
+     "title": "Kansere karşı bağışıklık sistemini güçlendiren protein",
+     "text": "Bilim insanları tek bir proteinin engellenmesinin bağışıklık hücrelerini yeniden programlayarak kanser hücrelerini yok etme yeteneğini artırdığını keşfetti. Bu keşif tümörlerle mücadelede yeni tedavilerin yolunu açabilir.",
+     "tone": "notr",
+     "source": "ScienceDaily Sağlık",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+     "ms": {
+      "ses5": 20991,
+      "ses6": 21668
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-health-e16c4b03.mp3",
+      "ses6": "2026-12-28/ses6-health-e16c4b03.mp3"
+     }
+    },
+    {
+     "id": "00acb9fc",
+     "title": "Fiziksel aktivitenin ruh sağlığına etkileri",
+     "text": "Boş zamanlarda yapılan egzersizlerin kalp ve kas sağlığının yanı sıra depresyon, anksiyete ve travma sonrası stres bozukluğu riskini azalttığı biliniyor. Düzenli hareket etmek genel ruh halini olumlu yönde destekliyor.",
+     "tone": "notr",
+     "source": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
+     "ms": {
+      "ses5": 20519,
+      "ses6": 21170
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-health-00acb9fc.mp3",
+      "ses6": "2026-12-28/ses6-health-00acb9fc.mp3"
+     }
+    },
+    {
+     "id": "85adabc8",
+     "title": "Otizmin genetik kökenindeki ortak bağ",
+     "text": "Bilim insanları fareler üzerinde yaptığı araştırmada, otizmle bağlantılı farklı genetik mutasyonların erken beyin gelişiminde aynı süreçleri aksattığını keşfetti. Bu aksamaların geçici gelişimsel gecikmeler olabileceği belirtiliyor.",
+     "tone": "notr",
+     "source": "ScienceDaily Sağlık",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+     "ms": {
+      "ses5": 21386,
+      "ses6": 22061
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-health-85adabc8.mp3",
+      "ses6": "2026-12-28/ses6-health-85adabc8.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Altmış beş yaş üzerindeki 39.000 kişinin katıldığı araştırma, düzenli yumurta tüketenlerde Alzheimer riskinin düşük olduğunu ortaya koydu.",
+    "ms": {
+     "ses5": 11092,
+     "ses6": 11437
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-health-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-health-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2212,
+    "ses6": 2251
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-health.mp3",
+    "ses6": "2026-12-28/ses6-health.mp3"
+   }
+  },
+  {
+   "id": "culture",
+   "title": "Kültür & Sanat",
+   "items": [
+    {
+     "id": "5cf3de0a",
+     "title": "Avengers: Doomsday Güney Kore Gişesinde Lider",
+     "text": "Marvel Studios imzalı Avengers: Doomsday filmi, 25-27 Aralık Noel hafta sonunda Güney Kore gişesinin zirvesindeki yerini korudu. Süper kahraman yapımı, bu dönemde 1.081.074 bilet satışıyla 8.6 milyon dolar hasılat elde etti.",
+     "tone": "notr",
+     "source": "Variety",
+     "url": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/",
+     "ms": {
+      "ses5": 25686,
+      "ses6": 26508
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-culture-5cf3de0a.mp3",
+      "ses6": "2026-12-28/ses6-culture-5cf3de0a.mp3"
+     }
+    },
+    {
+     "id": "371b0570",
+     "title": "Avengers: Doomsday Çin'de 150 Milyona Yaklaştı",
+     "text": "Disney'in Marvel filmi Avengers: Doomsday, Çin ana kara gişesinde 25-27 Aralık hafta sonunu ilk sırada tamamladı. Üç günlük sürede 17.3 milyon dolar gişe yapan yapım, toplamda 1 milyar yuan sınırını geride bıraktı.",
+     "tone": "notr",
+     "source": "Variety",
+     "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
+     "ms": {
+      "ses5": 23115,
+      "ses6": 23851
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-culture-371b0570.mp3",
+      "ses6": "2026-12-28/ses6-culture-371b0570.mp3"
+     }
+    },
+    {
+     "id": "bbb4f42b",
+     "title": "Türkiye'de Arkeolojik Kazı ve Eser Artışı",
+     "text": "Türk arkeolojisi, 2026 yılında gerçekleştirilen 795 arkeolojik kazı ve araştırma ile insanlık tarihine ışık tutmaya devam ediyor. Bu çalışmalar sonucunda müzelere 11.300 yeni eser kazandırıldı.",
+     "tone": "olumlu",
+     "source": "Sabah Kültür Sanat",
+     "url": "https://www.sabah.com.tr/yasam/anadolu-arkeolojisi-altin-cagini-yasiyor-7730949",
+     "ms": {
+      "ses5": 21185,
+      "ses6": 21865
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-culture-bbb4f42b.mp3",
+      "ses6": "2026-12-28/ses6-culture-bbb4f42b.mp3"
+     }
+    },
+    {
+     "id": "76bc2dc8",
+     "title": "Bing Crosby 1958'den Beri İlk Kez Zirvede",
+     "text": "Merhum sanatçı Bing Crosby, Ultimate Christmas albümüyle 1958 yılından bu yana ilk kez Billboard 200 listesinde 1 numaraya yükseldi. Sanatçı, son olarak Merry Christmas albümüyle bu başarıyı yakalamıştı.",
+     "tone": "olumlu",
+     "source": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/music/music-news/bing-crosby-first-no-1-album-since-1958-ultimate-christmas-1236786156/",
+     "ms": {
+      "ses5": 22718,
+      "ses6": 23435
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-culture-76bc2dc8.mp3",
+      "ses6": "2026-12-28/ses6-culture-76bc2dc8.mp3"
+     }
+    },
+    {
+     "id": "9b8a43c4",
+     "title": "Disney 2026 Küresel Gişesinde 6 Milyar Doları Aştı",
+     "text": "Disney, Avengers: Doomsday, Toy Story 5 ve The Devil Wears Prada 2 gibi yapımların başarılarıyla 2026 yılında küresel gişede 6 milyar dolar barajını aşan ilk stüdyo oldu.",
+     "tone": "olumlu",
+     "source": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
+     "ms": {
+      "ses5": 20724,
+      "ses6": 21380
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-culture-9b8a43c4.mp3",
+      "ses6": "2026-12-28/ses6-culture-9b8a43c4.mp3"
+     }
+    },
+    {
+     "id": "c6d46b7f",
+     "title": "Mehmet Akif Ersoy Kabri Başında Anıldı",
+     "text": "İstanbul Valiliği, İstiklal Marşı'nın yazarı Mehmet Akif Ersoy'un vefatının 90. yıl dönümünde kabri başında bir anma töreni düzenledi. Törenle birlikte şair yurdun dört bir yanında anılıyor.",
+     "tone": "notr",
+     "source": "TRT Kültür Sanat",
+     "url": "https://www.trthaber.com/haber/kultur-sanat/mehmet-akif-ersoy-kabri-basinda-anildi-968031.html",
+     "ms": {
+      "ses5": 18284,
+      "ses6": 18876
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-culture-c6d46b7f.mp3",
+      "ses6": "2026-12-28/ses6-culture-c6d46b7f.mp3"
+     }
+    },
+    {
+     "id": "d968a133",
+     "title": "Müzisyen Darrell Mansfield Hayatını Kaybetti",
+     "text": "1970'li yıllarda Hristiyan rock sahnesine blues-rock tarzını taşıyan öncü müzisyen Darrell Mansfield 76 yaşında vefat etti. Sanatçının uykusunda hayatını kaybettiği sosyal medya üzerinden duyuruldu.",
+     "tone": "agir",
+     "source": "Variety",
+     "url": "https://variety.com/2026/music/obituaries-people-news/darrell-mansfield-dead-christian-music-blues-rock-pioneer-1236984829/",
+     "ms": {
+      "ses5": 20384,
+      "ses6": 21023
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-culture-d968a133.mp3",
+      "ses6": "2026-12-28/ses6-culture-d968a133.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Avengers: Doomsday filmi, 25-27 Aralık tarihlerindeki Noel hafta sonunda Güney Kore gişesinde 1.081.074 bilet ve 8,6 milyon dolar hasılat elde etti.",
+    "ms": {
+     "ses5": 15603,
+     "ses6": 16093
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-culture-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-culture-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2333,
+    "ses6": 2362
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-culture.mp3",
+    "ses6": "2026-12-28/ses6-culture.mp3"
+   }
+  },
+  {
+   "id": "auto",
+   "title": "Otomobil & Ulaşım",
+   "items": [
+    {
+     "id": "f126814b",
+     "title": "Alpine A390 Modelleri İçin Geri Çağırma",
+     "text": "Alpine, arka invertörlerde aşırı ısınma ve elektrikli sedanın devre dışı kalma riskine karşı 2.200 adet A390 modelini geri çağırıyor. Yetkililer, sürücülere araçlarını derhal park etmeleri yönünde uyarıda bulundu.",
+     "tone": "notr",
+     "source": "Motor1",
+     "url": "https://www.motor1.com/news/820118/renault-alpine-a390-inverter-recall/",
+     "ms": {
+      "ses5": 22869,
+      "ses6": 23602
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-auto-f126814b.mp3",
+      "ses6": "2026-12-28/ses6-auto-f126814b.mp3"
+     }
+    },
+    {
+     "id": "1c92a727",
+     "title": "Gordon Ramsay'den Yeni Mustang Yatırımı",
+     "text": "Ünlü şef Gordon Ramsay, koleksiyonuna tamamen karbon fiber kaplamaya sahip 815 beygirlik yeni bir Mustang GTD ekledi. Bu özel aracın maliyeti 380.000 dolar olarak kayıtlara geçti.",
+     "tone": "olumlu",
+     "source": "Motor1",
+     "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/",
+     "ms": {
+      "ses5": 18966,
+      "ses6": 19563
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-auto-1c92a727.mp3",
+      "ses6": "2026-12-28/ses6-auto-1c92a727.mp3"
+     }
+    },
+    {
+     "id": "4498af32",
+     "title": "Volvo'nun 2027 Yılı Ürün Planı",
+     "text": "Volvo, yenilenen XC60 ve XC40 modellerini yılın başında bayilerde satışa sunacak. Yılın ortasında ise yeni EX50 modeli ürün gamına katılacak.",
+     "tone": "notr",
+     "source": "Motor1 Türkiye",
+     "url": "https://tr.motor1.com/news/820066/volvo-2027-planlar/",
+     "ms": {
+      "ses5": 17351,
+      "ses6": 17903
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-auto-4498af32.mp3",
+      "ses6": "2026-12-28/ses6-auto-4498af32.mp3"
+     }
+    },
+    {
+     "id": "31efe7c6",
+     "title": "Lamborghini'nin 2027 Teslimat Takvimi",
+     "text": "Lamborghini, 2027 yılı içerisinde Urus SE Performante ve Temerario Spyder modellerinin teslimatlarına başlamaya hazırlanıyor. Marka, yeni dönemde bu araçları kullanıcılarla buluşturacak.",
+     "tone": "notr",
+     "source": "Motor1 Türkiye",
+     "url": "https://tr.motor1.com/news/820081/lamborghini-2027-planlar/",
+     "ms": {
+      "ses5": 19782,
+      "ses6": 20407
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-auto-31efe7c6.mp3",
+      "ses6": "2026-12-28/ses6-auto-31efe7c6.mp3"
+     }
+    },
+    {
+     "id": "e3e88c9f",
+     "title": "Özel Üretim Süper Şarjlı Cadillac Escalade",
+     "text": "Specialty Vehicle Engineering, 2027 model Cadillac Escalade modelini 1.000 beygir gücünde süper şarjlı bir SUV'ye dönüştürdü. Sadece 50 adetle sınırlı tutulan bu araç, iki farklı V8 motor seçeneğiyle bayilerden sipariş edilebilecek.",
+     "tone": "notr",
+     "source": "Motor1",
+     "url": "https://www.motor1.com/news/820057/cadillac-escalade-sxr-power/",
+     "ms": {
+      "ses5": 23332,
+      "ses6": 24065
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-auto-e3e88c9f.mp3",
+      "ses6": "2026-12-28/ses6-auto-e3e88c9f.mp3"
+     }
+    },
+    {
+     "id": "6bb4671e",
+     "title": "Ford Bronco Avrupa Pazarına Geliyor",
+     "text": "Ford, 2027 yılı planlamaları kapsamında Bronco modelini hibrit motor seçenekleriyle Avrupa pazarına getirmeyi hedefliyor. Planlanan bu hamleyle birlikte araç yelpazesi genişleyecek.",
+     "tone": "notr",
+     "source": "Motor1 Türkiye",
+     "url": "https://tr.motor1.com/news/820102/ford-2027-planlar/",
+     "ms": {
+      "ses5": 18260,
+      "ses6": 18841
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-auto-6bb4671e.mp3",
+      "ses6": "2026-12-28/ses6-auto-6bb4671e.mp3"
+     }
+    },
+    {
+     "id": "83ebe69f",
+     "title": "MG'den 2027 Yılında Yeni Modeller",
+     "text": "MG, 2027 yılında uzun süredir beklenen MG 2 modelini piyasaya sürmeye hazırlanıyor. Aynı süreçte ZS ve S5 modelleri de yenilenerek kullanıcıların beğenisine sunulacak.",
+     "tone": "notr",
+     "source": "Motor1 Türkiye",
+     "url": "https://tr.motor1.com/news/820058/mg-2027-planlar/",
+     "ms": {
+      "ses5": 18820,
+      "ses6": 19424
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-auto-83ebe69f.mp3",
+      "ses6": "2026-12-28/ses6-auto-83ebe69f.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Alpine, arka invertörlerdeki aşırı ısınma riski nedeniyle 2.200 adet A390 modelini geri çağırıyor.",
+    "ms": {
+     "ses5": 9879,
+     "ses6": 10183
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-auto-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-auto-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 2420,
+    "ses6": 2465
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-auto.mp3",
+    "ses6": "2026-12-28/ses6-auto.mp3"
+   }
+  },
+  {
+   "id": "gaming",
+   "title": "Oyun",
+   "items": [
+    {
+     "id": "941e4894",
+     "title": "Orijinal Marathon Oyunu Unreal Engine 5 İle Yenileniyor",
+     "text": "Otuz yıldan uzun süre önce çıkan orijinal Marathon, Unreal Engine 5 motoru kullanılarak baştan aşağı yenileniyor. Yapılan çalışmalarla birlikte oyun büyük ölçüde modern bir yapıya kavuşturuluyor.",
+     "tone": "olumlu",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/orijinal-marathon-unreal-engine-5-ile-yeniden-yapiliyor-haber-265406",
+     "ms": {
+      "ses5": 20119,
+      "ses6": 20753
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-gaming-941e4894.mp3",
+      "ses6": "2026-12-28/ses6-gaming-941e4894.mp3"
+     }
+    },
+    {
+     "id": "944a4484",
+     "title": "Medal of Honor: Allied Assault Bilgisayarlar İçin Yenileniyor",
+     "text": "Unutulmaz yapımlar arasında yer alan Medal of Honor: Allied Assault, görsel açıdan geliştirilmiş yeni PC versiyonuyla geri dönüyor. Geliştiricilere göre oyunun orijinal ruhu tamamen korunacak.",
+     "tone": "olumlu",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/medal-of-honor-allied-assault-pc-icin-bastan-asagi-yenileniyor-haber-265414",
+     "ms": {
+      "ses5": 21357,
+      "ses6": 22034
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-gaming-944a4484.mp3",
+      "ses6": "2026-12-28/ses6-gaming-944a4484.mp3"
+     }
+    },
+    {
+     "id": "7f74c30b",
+     "title": "Moon Sweepers İki Milyon Satış Rakamına Ulaştı",
+     "text": "İki arkadaş tarafından geliştirilen Moon Sweepers, sıra dışı konseptiyle kısa sürede büyük bir başarı yakaladı. Oyun toplamda 2 milyon satış rakamına ulaştı.",
+     "tone": "olumlu",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/iki-arkadasin-gelistirdigi-moon-sweepers-2-milyon-satisa-ulasti-haber-265411",
+     "ms": {
+      "ses5": 16938,
+      "ses6": 17474
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-gaming-7f74c30b.mp3",
+      "ses6": "2026-12-28/ses6-gaming-7f74c30b.mp3"
+     }
+    },
+    {
+     "id": "9795b78b",
+     "title": "Ratchet: Gladiator Hayran Yapımı Projeyle Bilgisayarlara Geldi",
+     "text": "Yirmi bir yıllık PlayStation 2 klasiği Ratchet: Gladiator, hayranların hazırladığı proje sayesinde bilgisayarlara uyarlandı. Oyun artık geniş ekran desteği ve 60 FPS gibi modern ayarlarla oynanabiliyor.",
+     "tone": "olumlu",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/21-yillik-ratchet-gladiator-pc-ye-tasindi-haber-265400",
+     "ms": {
+      "ses5": 22490,
+      "ses6": 23190
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-gaming-9795b78b.mp3",
+      "ses6": "2026-12-28/ses6-gaming-9795b78b.mp3"
+     }
+    },
+    {
+     "id": "d109018f",
+     "title": "RTX 3060 İçin Performans Sınırını Kaldıran Araç Çıktı",
+     "text": "Açık kaynaklı yeni bir araç sayesinde RTX 3060 ekran kartı, bazı yapay zeka işlemlerinde yüzde 87 oranında daha yüksek performans sunabiliyor. Ancak bu araç her kullanıcıya hitap etmiyor.",
+     "tone": "olumlu",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/rtx-3060-in-gizli-performans-sinirini-kaldirdilar-yuzde-87-hizlandi-teknoloji-265399",
+     "ms": {
+      "ses5": 21726,
+      "ses6": 22430
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-gaming-d109018f.mp3",
+      "ses6": "2026-12-28/ses6-gaming-d109018f.mp3"
+     }
+    },
+    {
+     "id": "63316bfb",
+     "title": "Intel DDR6 Bellek Yarışında Öne Geçmeyi Hedefliyor",
+     "text": "Intel, yeni nesil DDR6 bellekleri destekleyen anakartlar üzerinde çalışmalara başladı. Şirket bu hamleyle birlikte bellek teknolojilerinde AMD'nin önüne geçmeyi hedefliyor.",
+     "tone": "notr",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/intel-ddr6-yarisinda-amd-yi-geride-birakmaya-hazirlaniyor-teknoloji-265398",
+     "ms": {
+      "ses5": 17858,
+      "ses6": 18444
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-gaming-63316bfb.mp3",
+      "ses6": "2026-12-28/ses6-gaming-63316bfb.mp3"
+     }
+    },
+    {
+     "id": "01593817",
+     "title": "Kingdom Come Yaratıcısına Göre Oyunların Geleceği Yapay Zekada",
+     "text": "Kingdom Come serisinin yaratıcısı Daniel Vavra, yeni oyun projesinde benimsediği geliştirme yöntemlerini paylaştı. Geliştiriciye göre oyunların geleceği yapay zekaya dayanıyor.",
+     "tone": "notr",
+     "source": "Merlin'in Kazanı",
+     "url": "https://www.merlininkazani.com/kingdom-come-in-gelistiricisine-gore-oyunlarin-gelecegi-yapay-zekada-haber-265413",
+     "ms": {
+      "ses5": 19577,
+      "ses6": 20185
+     },
+     "audio": {
+      "ses5": "2026-12-28/ses5-gaming-01593817.mp3",
+      "ses6": "2026-12-28/ses6-gaming-01593817.mp3"
+     }
+    }
+   ],
+   "teaser": {
+    "text": "Otuz yıldan uzun süre önce çıkan orijinal Marathon oyunu, Unreal Engine 5 motoru kullanılarak yenileniyor.",
+    "ms": {
+     "ses5": 8567,
+     "ses6": 8829
+    },
+    "audio": {
+     "ses5": "2026-12-28/ses5-gaming-tanitim.mp3",
+     "ses6": "2026-12-28/ses6-gaming-tanitim.mp3"
+    }
+   },
+   "ms": {
+    "ses5": 1815,
+    "ses6": 1859
+   },
+   "audio": {
+    "ses5": "2026-12-28/ses5-gaming.mp3",
+    "ses6": "2026-12-28/ses6-gaming.mp3"
+   }
+  }
+ ],
+ "closing": {
+  "text": "Bugünlük bu kadar. Bu yayın yapay zekâ ile hazırlanıp seslendirildi ve yatırım tavsiyesi içermez. İyi günler.",
+  "ms": {
+   "ses5": 10163,
+   "ses6": 10443
+  },
+  "audio": {
+   "ses5": "2026-12-28/ses5-kapanis.mp3",
+   "ses6": "2026-12-28/ses6-kapanis.mp3"
+  }
+ }
+}
